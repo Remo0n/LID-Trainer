@@ -1,0 +1,3411 @@
+[
+  {
+    "id": 1,
+    "question": "In Deutschland dürfen Menschen offen etwas gegen die Regierung sagen, weil ...",
+    "options": {
+      "A": "hier Religionsfreiheit gilt.",
+      "B": "die Menschen Steuern zahlen.",
+      "C": "die Redefreiheit im Grundgesetz garantiert ist.",
+      "D": "die Regierung das von den Medien verlangt."
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 2,
+    "question": "In Deutschland können Bürgerinnen und Bürger einen Politiker nicht mehr wählen, wenn ihnen seine Arbeit nicht gefällt. Das ist ein Merkmal von ...",
+    "options": {
+      "A": "Diktatur.",
+      "B": "Demokratie.",
+      "C": "Anarchie.",
+      "D": "Monarchie."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 3,
+    "question": "Welches Recht haben Bürgerinnen und Bürger in einer Demokratie?",
+    "options": {
+      "A": "Sie dürfen keine Partei gründen.",
+      "B": "Sie dürfen die Regierung wählen.",
+      "C": "Sie dürfen keine Meinung äußern.",
+      "D": "Sie dürfen nicht demonstrieren."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 4,
+    "question": "Was ist das Grundgesetz?",
+    "options": {
+      "A": "Das ist die Verfassung Deutschlands.",
+      "B": "Das ist das wichtigste Schulbuch in Deutschland.",
+      "C": "Das ist eine Sammlung von deutschen Volksliedern.",
+      "D": "Das ist das Steuergesetz in Deutschland."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 5,
+    "question": "Was schützt das Grundgesetz?",
+    "options": {
+      "A": "die Grundrechte der Menschen",
+      "B": "die Steuergesetze",
+      "C": "die Verkehrsregeln",
+      "D": "die Schulpflicht"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 6,
+    "question": "Deutschland ist eine Republik. Was bedeutet das?",
+    "options": {
+      "A": "Deutschland wird von einem Kaiser regiert.",
+      "B": "Das Staatsoberhaupt wird nicht geerbt, sondern gewählt oder bestimmt.",
+      "C": "In Deutschland gibt es keine Parteien.",
+      "D": "In Deutschland gibt es keine Verfassung."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 7,
+    "question": "Was bedeutet die Würde des Menschen ist unantastbar (Artikel 1 Grundgesetz)?",
+    "options": {
+      "A": "Der Staat muss jeden Menschen als Person respektieren.",
+      "B": "Der Staat muss für alle Menschen eine Arbeit haben.",
+      "C": "Der Staat muss alle Menschen ernähren.",
+      "D": "Der Staat muss alle Menschen kleiden."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 8,
+    "question": "Für welche Werte steht das Grundgesetz?",
+    "options": {
+      "A": "Diktatur, Unrecht, Unfreiheit",
+      "B": "Freiheit, Gleichheit, Solidarität",
+      "C": "Krieg, Gewalt, Unterdrückung",
+      "D": "Wirtschaft, Technik, Wissenschaft"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 9,
+    "question": "Was ist in Deutschland durch das Grundgesetz garantiert?",
+    "options": {
+      "A": "die Pressefreiheit",
+      "B": "die Schulpflicht",
+      "C": "die Wehrpflicht",
+      "D": "der Wahlkampf"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 10,
+    "question": "Welcher Artikel im Grundgesetz schützt die Gleichberechtigung von Mann und Frau?",
+    "options": {
+      "A": "Artikel 1",
+      "B": "Artikel 2",
+      "C": "Artikel 3",
+      "D": "Artikel 4"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 11,
+    "question": "Was garantiert Artikel 1 des Grundgesetzes?",
+    "options": {
+      "A": "die Unantastbarkeit der Menschenwürde",
+      "B": "das Recht auf Arbeit",
+      "C": "das Recht auf Bildung",
+      "D": "das Recht auf Wohnung"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 12,
+    "question": "Ab welchem Alter darf man in Deutschland wählen?",
+    "options": {
+      "A": "16 Jahre",
+      "B": "18 Jahre",
+      "C": "20 Jahre",
+      "D": "21 Jahre"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 13,
+    "question": "Wie oft wird der Deutsche Bundestag gewählt?",
+    "options": {
+      "A": "alle 3 Jahre",
+      "B": "alle 4 Jahre",
+      "C": "alle 5 Jahre",
+      "D": "alle 6 Jahre"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 14,
+    "question": "Das Staatsoberhaupt in Deutschland ist ...",
+    "options": {
+      "A": "der Bundeskanzler.",
+      "B": "der Bundespräsident.",
+      "C": "der Bundestagspräsident.",
+      "D": "der Ministerpräsident."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 15,
+    "question": "Wie heißt der Regierungschef in Deutschland?",
+    "options": {
+      "A": "Bundespräsident",
+      "B": "Bundeskanzler",
+      "C": "Bundesratspräsident",
+      "D": "Ministerpräsident"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 16,
+    "question": "Was ist der Bundestag?",
+    "options": {
+      "A": "das deutsche Staatsoberhaupt",
+      "B": "das deutsche Parlament",
+      "C": "die deutsche Regierung",
+      "D": "das deutsche Bundesgericht"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 17,
+    "question": "Wie nennt man in Deutschland die Regierung des Bundes?",
+    "options": {
+      "A": "Bundesrat",
+      "B": "Bundestag",
+      "C": "Bundesregierung",
+      "D": "Bundesversammlung"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 18,
+    "question": "Wie nennt man die Parlamente der deutschen Bundesländer?",
+    "options": {
+      "A": "Bundesräte",
+      "B": "Landtage",
+      "C": "Kreistage",
+      "D": "Stadträte"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 19,
+    "question": "Welche Funktion hat der Bundesrat in Deutschland?",
+    "options": {
+      "A": "Der Bundesrat ist die Regierung Deutschlands.",
+      "B": "Der Bundesrat vertritt die Länder auf Bundesebene.",
+      "C": "Der Bundesrat wählt den Bundespräsidenten.",
+      "D": "Der Bundesrat ist das höchste Gericht Deutschlands."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 20,
+    "question": "Wie viele Bundesländer hat Deutschland?",
+    "options": {
+      "A": "13",
+      "B": "14",
+      "C": "15",
+      "D": "16"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": 21,
+    "question": "Welche Stadt ist die Hauptstadt von Deutschland?",
+    "options": {
+      "A": "Hamburg",
+      "B": "München",
+      "C": "Frankfurt am Main",
+      "D": "Berlin"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": 22,
+    "question": "Welche Flagge hat Deutschland?",
+    "options": {
+      "A": "schwarz-rot-gold",
+      "B": "schwarz-weiß-rot",
+      "C": "blau-weiß-rot",
+      "D": "grün-weiß-schwarz"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 23,
+    "question": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+    "options": {
+      "A": "1945",
+      "B": "1949",
+      "C": "1955",
+      "D": "1961"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 24,
+    "question": "Wann wurde die Berliner Mauer gebaut?",
+    "options": {
+      "A": "1949",
+      "B": "1955",
+      "C": "1961",
+      "D": "1968"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 25,
+    "question": "Wann fiel die Berliner Mauer?",
+    "options": {
+      "A": "1985",
+      "B": "1987",
+      "C": "1989",
+      "D": "1991"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 26,
+    "question": "Wann wurde Deutschland wiedervereinigt?",
+    "options": {
+      "A": "1989",
+      "B": "1990",
+      "C": "1991",
+      "D": "1992"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 27,
+    "question": "Was war die DDR?",
+    "options": {
+      "A": "die Demokratische Deutschen Republik",
+      "B": "die Deutsche Demokratische Republik",
+      "C": "die Deutsche Demokratische Regierung",
+      "D": "die Demokratische Deutschen Regierung"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 28,
+    "question": "Wann begann der Zweite Weltkrieg?",
+    "options": {
+      "A": "1933",
+      "B": "1935",
+      "C": "1939",
+      "D": "1941"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 29,
+    "question": "Wann endete der Zweite Weltkrieg?",
+    "options": {
+      "A": "1943",
+      "B": "1944",
+      "C": "1945",
+      "D": "1946"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 30,
+    "question": "Wann begann die Zeit des Nationalsozialismus in Deutschland?",
+    "options": {
+      "A": "1929",
+      "B": "1933",
+      "C": "1935",
+      "D": "1939"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 31,
+    "question": "Was versteht man unter dem Holocaust?",
+    "options": {
+      "A": "den Zweiten Weltkrieg",
+      "B": "die Ermordung von Millionen Juden durch die Nationalsozialisten",
+      "C": "die Gründung des Staates Israel",
+      "D": "die Besatzung durch die Alliierten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 32,
+    "question": "Was ist Antisemitismus?",
+    "options": {
+      "A": "eine Ablehnung von Christen",
+      "B": "eine Feindschaft gegenüber Juden",
+      "C": "eine Ablehnung von Muslimen",
+      "D": "eine Feindschaft gegenüber Ausländern"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 33,
+    "question": "Deutschland ist Mitglied der Europäischen Union. Was bedeutet das für die Deutschen?",
+    "options": {
+      "A": "Sie müssen Militärdienst leisten.",
+      "B": "Sie dürfen in allen EU-Ländern leben und arbeiten.",
+      "C": "Sie müssen Englisch sprechen.",
+      "D": "Sie dürfen nicht mehr reisen."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 34,
+    "question": "Wann trat Deutschland der Europäischen Union bei?",
+    "options": {
+      "A": "1949 als Gründungsmitglied",
+      "B": "1957 als Gründungsmitglied (damals EWG)",
+      "C": "1973",
+      "D": "1990"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 35,
+    "question": "Welche Währung gilt in Deutschland?",
+    "options": {
+      "A": "die Mark",
+      "B": "der Dollar",
+      "C": "der Euro",
+      "D": "das Pfund"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 36,
+    "question": "Deutschland ist ein Sozialstaat. Was bedeutet das?",
+    "options": {
+      "A": "Alle Menschen müssen gleich viel verdienen.",
+      "B": "Der Staat sorgt für soziale Sicherheit und Gerechtigkeit.",
+      "C": "Alle Menschen müssen für den Staat arbeiten.",
+      "D": "Alle Menschen werden vom Staat ernährt."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 37,
+    "question": "Was ist das Sozialversicherungssystem?",
+    "options": {
+      "A": "eine Versicherung gegen Diebstahl",
+      "B": "ein System zur sozialen Absicherung der Bevölkerung",
+      "C": "eine Versicherung für Unternehmen",
+      "D": "eine Versicherung für Ausländer"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 38,
+    "question": "Wer bezahlt in Deutschland die Beiträge zur Sozialversicherung?",
+    "options": {
+      "A": "nur die Arbeitgeber",
+      "B": "nur die Arbeitnehmer",
+      "C": "Arbeitgeber und Arbeitnehmer gemeinsam",
+      "D": "nur der Staat"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 39,
+    "question": "Was ist die Aufgabe der Gewerkschaften in Deutschland?",
+    "options": {
+      "A": "Sie vertreten die Interessen der Unternehmer.",
+      "B": "Sie vertreten die Interessen der Arbeitnehmer.",
+      "C": "Sie vertreten die Interessen des Staates.",
+      "D": "Sie vertreten die Interessen der Kirchen."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 40,
+    "question": "Was ist eine Partei?",
+    "options": {
+      "A": "eine Gruppe von Menschen, die gemeinsam feiern",
+      "B": "eine Organisation, die politische Ziele verfolgt",
+      "C": "eine staatliche Behörde",
+      "D": "eine Religionsgemeinschaft"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 41,
+    "question": "Welche Aufgabe hat das Bundesverfassungsgericht?",
+    "options": {
+      "A": "Es verabschiedet Gesetze.",
+      "B": "Es wacht darüber, dass die Verfassung eingehalten wird.",
+      "C": "Es wählt den Bundespräsidenten.",
+      "D": "Es bildet die Regierung."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 42,
+    "question": "In Deutschland gibt es eine unabhängige Justiz. Was bedeutet das?",
+    "options": {
+      "A": "Die Richter werden vom Volk gewählt.",
+      "B": "Die Richter werden von der Regierung ernannt und können frei entscheiden.",
+      "C": "Die Gerichte sind nicht an die Regierung gebunden.",
+      "D": "Die Gerichte werden von den Bürgern finanziert."
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 43,
+    "question": "Welches Prinzip bedeutet: Niemand steht über dem Gesetz?",
+    "options": {
+      "A": "das Demokratieprinzip",
+      "B": "das Rechtstaatsprinzip",
+      "C": "das Föderalismusprinzip",
+      "D": "das Sozialstaatsprinzip"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 44,
+    "question": "Was verstehen wir in Deutschland unter Religionsfreiheit?",
+    "options": {
+      "A": "Jeder muss einer Religion angehören.",
+      "B": "Jeder kann frei entscheiden, welcher Religion er angehört.",
+      "C": "In Deutschland ist nur das Christentum erlaubt.",
+      "D": "In Deutschland ist Religion verboten."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 45,
+    "question": "Was ist Meinungsfreiheit?",
+    "options": {
+      "A": "das Recht, die eigene Meinung zu äußern",
+      "B": "das Recht, keine Meinung zu haben",
+      "C": "das Recht, anderen Menschen zu befehlen",
+      "D": "das Recht, die Regierung zu kritisieren"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 46,
+    "question": "Was versteht man in Deutschland unter Pressefreiheit?",
+    "options": {
+      "A": "Die Presse darf nur positive Berichte schreiben.",
+      "B": "Die Presse kann frei und ohne staatliche Zensur berichten.",
+      "C": "Die Presse gehört dem Staat.",
+      "D": "Die Presse darf keine Kritik üben."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 47,
+    "question": "Was versteht man unter Versammlungsfreiheit?",
+    "options": {
+      "A": "das Recht, überall wohnen zu dürfen",
+      "B": "das Recht, sich friedlich zu versammeln und zu demonstrieren",
+      "C": "das Recht, eine eigene Partei zu gründen",
+      "D": "das Recht, Waffen zu tragen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 48,
+    "question": "Welche der folgenden Grundrechte stehen im Grundgesetz?",
+    "options": {
+      "A": "Recht auf Arbeit und Wohnung",
+      "B": "Meinungsfreiheit, Religionsfreiheit, Gleichheit vor dem Gesetz",
+      "C": "Recht auf kostenlose Bildung und Gesundheit",
+      "D": "Recht auf Urlaub und Freizeit"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 49,
+    "question": "Was gilt in Deutschland für alle Menschen gleichermaßen?",
+    "options": {
+      "A": "die Schulpflicht",
+      "B": "die Gleichheit vor dem Gesetz",
+      "C": "das Wahlrecht",
+      "D": "das Recht auf Staatsangehörigkeit"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 50,
+    "question": "Wie heißt das höchste Gericht in Deutschland?",
+    "options": {
+      "A": "Bundesgerichtshof",
+      "B": "Bundesverwaltungsgericht",
+      "C": "Bundesverfassungsgericht",
+      "D": "Bundessozialgericht"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 51,
+    "question": "In Deutschland gilt die Gleichberechtigung von Mann und Frau. Was bedeutet das für den Alltag?",
+    "options": {
+      "A": "Frauen dürfen nur in bestimmten Berufen arbeiten.",
+      "B": "Männer und Frauen haben dieselben Rechte und Pflichten.",
+      "C": "Frauen bekommen mehr Lohn als Männer.",
+      "D": "Männer haben mehr Rechte als Frauen."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 52,
+    "question": "Welches Recht haben Kinder in Deutschland?",
+    "options": {
+      "A": "Sie dürfen arbeiten.",
+      "B": "Sie haben ein Recht auf Bildung und Schutz.",
+      "C": "Sie dürfen wählen.",
+      "D": "Sie haben keine besonderen Rechte."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 53,
+    "question": "Was ist in Deutschland Pflicht für Kinder?",
+    "options": {
+      "A": "Religionsunterricht",
+      "B": "Schulbesuch",
+      "C": "Sport",
+      "D": "Musikunterricht"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 54,
+    "question": "Welche Schule schließt in Deutschland mit dem Abitur ab?",
+    "options": {
+      "A": "Hauptschule",
+      "B": "Realschule",
+      "C": "Gymnasium",
+      "D": "Berufsschule"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 55,
+    "question": "Wer hat in Deutschland das Sorgerecht für Kinder?",
+    "options": {
+      "A": "der Staat",
+      "B": "die Eltern",
+      "C": "die Schule",
+      "D": "die Großeltern"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 56,
+    "question": "Was ist das Jugendamt?",
+    "options": {
+      "A": "eine Schule für Jugendliche",
+      "B": "eine Behörde, die das Wohl von Kindern und Jugendlichen schützt",
+      "C": "eine Organisation für Jugendsport",
+      "D": "eine Behörde für Ausbildungsplätze"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 57,
+    "question": "Was ist die Aufgabe der Polizei in Deutschland?",
+    "options": {
+      "A": "Sie schützt die Regierung.",
+      "B": "Sie schützt die Bürger und sorgt für Sicherheit und Ordnung.",
+      "C": "Sie schützt die Grenzen Deutschlands.",
+      "D": "Sie schützt die Kirchen."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 58,
+    "question": "Was ist eine Steuererklärung?",
+    "options": {
+      "A": "eine Erklärung über den eigenen Glauben",
+      "B": "ein Formular, das man beim Finanzamt einreicht, um die Steuer zu berechnen",
+      "C": "eine Erklärung für den Arbeitgeber",
+      "D": "ein Vertrag mit der Krankenkasse"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 59,
+    "question": "Warum zahlen Menschen in Deutschland Steuern?",
+    "options": {
+      "A": "um die Regierung zu bezahlen",
+      "B": "um staatliche Aufgaben wie Bildung, Straßen und Sicherheit zu finanzieren",
+      "C": "um ins Ausland reisen zu dürfen",
+      "D": "um ein Auto kaufen zu dürfen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 60,
+    "question": "Was bedeutet Gewaltenteilung?",
+    "options": {
+      "A": "Die Macht im Staat ist auf mehrere unabhängige Organe verteilt.",
+      "B": "Der Staat hat das Gewaltmonopol.",
+      "C": "Die Polizei hat alle Macht.",
+      "D": "Das Militär hat alle Macht."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 61,
+    "question": "Welche drei Gewalten gibt es im deutschen Staat?",
+    "options": {
+      "A": "Polizei, Armee, Kirche",
+      "B": "Legislative, Exekutive, Judikative",
+      "C": "Bundestag, Bundesrat, Bundesregierung",
+      "D": "Bund, Länder, Kommunen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 62,
+    "question": "Welches Organ hat in Deutschland die gesetzgebende Gewalt (Legislative)?",
+    "options": {
+      "A": "die Bundesregierung",
+      "B": "der Bundestag",
+      "C": "das Bundesverfassungsgericht",
+      "D": "der Bundespräsident"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 63,
+    "question": "Welches Organ hat in Deutschland die ausführende Gewalt (Exekutive)?",
+    "options": {
+      "A": "der Bundestag",
+      "B": "die Bundesregierung",
+      "C": "das Bundesverfassungsgericht",
+      "D": "der Bundesrat"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 64,
+    "question": "Was ist Föderalismus?",
+    "options": {
+      "A": "ein Staat mit nur einer Regierung",
+      "B": "ein Staat, der aus mehreren Ländern besteht, die eigene Rechte haben",
+      "C": "ein Staat ohne Regierung",
+      "D": "ein Staat mit einer Diktatur"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 65,
+    "question": "Was ist eine Volksabstimmung?",
+    "options": {
+      "A": "eine Wahl zum Parlament",
+      "B": "eine direkte Abstimmung der Bevölkerung über eine politische Frage",
+      "C": "eine Wahl des Bundespräsidenten",
+      "D": "eine Befragung durch den Staat"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 66,
+    "question": "Was ist eine Petition?",
+    "options": {
+      "A": "ein Antrag auf Staatsangehörigkeit",
+      "B": "eine schriftliche Bitte oder Beschwerde an eine staatliche Behörde",
+      "C": "ein Wahlzettel",
+      "D": "ein Gesetzentwurf"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 67,
+    "question": "Was bedeutet kommunale Selbstverwaltung?",
+    "options": {
+      "A": "Der Bund regelt alle lokalen Angelegenheiten.",
+      "B": "Städte und Gemeinden können ihre Angelegenheiten selbst regeln.",
+      "C": "Das Bundesland regelt alle lokalen Angelegenheiten.",
+      "D": "Die EU regelt alle lokalen Angelegenheiten."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 68,
+    "question": "Wo wählt man in Deutschland den Bürgermeister?",
+    "options": {
+      "A": "im Bundestag",
+      "B": "auf lokaler Ebene (Stadt oder Gemeinde)",
+      "C": "im Bundesrat",
+      "D": "in der Kirche"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 69,
+    "question": "Was ist das Bundesamt für Migration und Flüchtlinge (BAMF)?",
+    "options": {
+      "A": "eine Schule für Migranten",
+      "B": "eine Behörde, die Asyl- und Aufenthaltsverfahren bearbeitet",
+      "C": "eine Organisation für Flüchtlingshilfe",
+      "D": "eine Behörde für Staatsangehörigkeit"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 70,
+    "question": "Was ist Asyl?",
+    "options": {
+      "A": "eine Unterkunft für Touristen",
+      "B": "Schutz für politisch Verfolgte in einem anderen Land",
+      "C": "eine Form der Einwanderung für Arbeit",
+      "D": "eine staatliche Förderung für Arme"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 71,
+    "question": "Was versteht man unter Integration?",
+    "options": {
+      "A": "die vollständige Anpassung an die deutsche Kultur",
+      "B": "das Aufgehen in der Gesellschaft unter Beibehaltung der eigenen Identität",
+      "C": "die Rückkehr ins Heimatland",
+      "D": "das Leben in einer geschlossenen Gemeinschaft"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 72,
+    "question": "Was müssen Sie tun, wenn Sie in Deutschland wohnen und sich die Adresse ändert?",
+    "options": {
+      "A": "Sie müssen nichts tun.",
+      "B": "Sie müssen sich beim Einwohnermeldeamt ummelden.",
+      "C": "Sie müssen die Polizei informieren.",
+      "D": "Sie müssen das Finanzamt informieren."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 73,
+    "question": "Was ist das Einwohnermeldeamt?",
+    "options": {
+      "A": "eine Stelle für die Ausstellung von Reisepässen",
+      "B": "eine Behörde, die die Wohnadressen der Bürger registriert",
+      "C": "eine Behörde für Arbeitserlaubnisse",
+      "D": "eine Schule für Einwanderer"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 74,
+    "question": "Was ist der Personalausweis?",
+    "options": {
+      "A": "ein Ausweis für Mitarbeiter eines Unternehmens",
+      "B": "ein amtliches Dokument zum Nachweis der Identität",
+      "C": "ein Führerschein",
+      "D": "ein Reisepass für Europa"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 75,
+    "question": "Ab welchem Alter muss man in Deutschland einen Personalausweis besitzen?",
+    "options": {
+      "A": "12 Jahre",
+      "B": "14 Jahre",
+      "C": "16 Jahre",
+      "D": "18 Jahre"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 76,
+    "question": "Was ist ein Reisepass?",
+    "options": {
+      "A": "ein Dokument für Reisen innerhalb Deutschlands",
+      "B": "ein amtliches Dokument für Reisen ins Ausland",
+      "C": "ein Dokument für den öffentlichen Nahverkehr",
+      "D": "ein Dokument für Ausländer in Deutschland"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 77,
+    "question": "Was ist die Krankenversicherung?",
+    "options": {
+      "A": "eine Versicherung gegen Einbruch",
+      "B": "eine Versicherung, die Arztkosten übernimmt",
+      "C": "eine Versicherung für den Todesfall",
+      "D": "eine Versicherung gegen Arbeitslosigkeit"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 78,
+    "question": "Was zahlt die Rentenversicherung?",
+    "options": {
+      "A": "die Miete im Alter",
+      "B": "eine Rente im Alter oder bei Erwerbsminderung",
+      "C": "die Gesundheitskosten im Alter",
+      "D": "die Pflegekosten im Alter"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 79,
+    "question": "Wann bekommt man in Deutschland Arbeitslosengeld?",
+    "options": {
+      "A": "wenn man noch nie gearbeitet hat",
+      "B": "wenn man mindestens 12 Monate in den letzten 2 Jahren gearbeitet hat und arbeitslos geworden ist",
+      "C": "wenn man krank ist",
+      "D": "wenn man eine Ausbildung macht"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 80,
+    "question": "Was ist eine Berufsausbildung in Deutschland?",
+    "options": {
+      "A": "eine universitäre Ausbildung",
+      "B": "eine praktische Ausbildung in einem Betrieb, oft kombiniert mit Berufsschule",
+      "C": "eine schulische Ausbildung ohne Praxis",
+      "D": "eine staatliche Ausbildung bei Behörden"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 81,
+    "question": "Was ist das duale Ausbildungssystem?",
+    "options": {
+      "A": "ein Ausbildungssystem für zwei Berufe gleichzeitig",
+      "B": "ein Ausbildungssystem, das Betrieb und Berufsschule kombiniert",
+      "C": "ein Ausbildungssystem nur in der Schule",
+      "D": "ein Ausbildungssystem nur im Betrieb"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 82,
+    "question": "Was ist ein Betriebsrat?",
+    "options": {
+      "A": "die Leitung eines Unternehmens",
+      "B": "eine gewählte Interessenvertretung der Arbeitnehmer im Betrieb",
+      "C": "eine staatliche Behörde zur Kontrolle von Unternehmen",
+      "D": "ein Beratungsunternehmen für Firmen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 83,
+    "question": "Was ist Tarifvertrag?",
+    "options": {
+      "A": "ein Vertrag zwischen Staat und Unternehmen",
+      "B": "ein Vertrag zwischen Gewerkschaft und Arbeitgebern über Löhne und Arbeitsbedingungen",
+      "C": "ein Vertrag zwischen Arbeitnehmer und Arbeitgeber",
+      "D": "ein Vertrag zwischen Unternehmen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 84,
+    "question": "Was ist Mindestlohn?",
+    "options": {
+      "A": "der maximale Lohn, den Arbeitgeber zahlen dürfen",
+      "B": "der gesetzlich festgelegte niedrigste Lohn, der gezahlt werden muss",
+      "C": "der durchschnittliche Lohn in Deutschland",
+      "D": "der Lohn für Auszubildende"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 85,
+    "question": "Wo kann man in Deutschland Hilfe bei der Jobsuche bekommen?",
+    "options": {
+      "A": "beim Finanzamt",
+      "B": "bei der Agentur für Arbeit",
+      "C": "beim Bundesverfassungsgericht",
+      "D": "beim Einwohnermeldeamt"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 86,
+    "question": "Was ist das Mietrecht in Deutschland?",
+    "options": {
+      "A": "das Recht, ein Haus zu kaufen",
+      "B": "die Gesamtheit der Regeln für Vermieter und Mieter",
+      "C": "das Recht auf eine staatliche Wohnung",
+      "D": "die Regelungen für den Wohnungsbau"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 87,
+    "question": "Was ist ein Mietvertrag?",
+    "options": {
+      "A": "ein Vertrag zum Kauf einer Wohnung",
+      "B": "ein Vertrag zwischen Vermieter und Mieter über die Nutzung einer Wohnung",
+      "C": "ein Vertrag für eine Wohngemeinschaft",
+      "D": "ein Vertrag mit dem Staat über eine Sozialwohnung"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 88,
+    "question": "Was ist die Kfz-Versicherung?",
+    "options": {
+      "A": "eine freiwillige Versicherung für das Auto",
+      "B": "eine gesetzlich vorgeschriebene Versicherung für Kraftfahrzeuge",
+      "C": "eine Versicherung für Fahrräder",
+      "D": "eine staatliche Versicherung für alle Fahrzeuge"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 89,
+    "question": "Was regelt das Straßenverkehrsgesetz?",
+    "options": {
+      "A": "den Bau von Straßen",
+      "B": "das Verhalten im Straßenverkehr",
+      "C": "die Besteuerung von Fahrzeugen",
+      "D": "die Produktion von Fahrzeugen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 90,
+    "question": "Was ist der TÜV?",
+    "options": {
+      "A": "eine staatliche Behörde",
+      "B": "eine technische Prüforganisation, die u.a. Fahrzeuge überprüft",
+      "C": "eine Fahrschule",
+      "D": "eine Versicherungsgesellschaft"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 91,
+    "question": "Wie oft müssen Autos in Deutschland zum TÜV?",
+    "options": {
+      "A": "jedes Jahr",
+      "B": "alle 2 Jahre (bei älteren Fahrzeugen jährlich)",
+      "C": "alle 3 Jahre",
+      "D": "alle 5 Jahre"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 92,
+    "question": "Was ist ein Ehrenamt?",
+    "options": {
+      "A": "eine bezahlte Stelle beim Staat",
+      "B": "eine freiwillige, unbezahlte Tätigkeit für das Gemeinwohl",
+      "C": "ein Titel für besondere Verdienste",
+      "D": "eine Führungsposition in einer Partei"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 93,
+    "question": "Was ist das Kirchensteuer in Deutschland?",
+    "options": {
+      "A": "eine staatliche Steuer auf alle Bürger",
+      "B": "eine Steuer, die Mitglieder bestimmter Kirchen zahlen",
+      "C": "eine Steuer auf Kirchengebäude",
+      "D": "eine freiwillige Spende an die Kirche"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 94,
+    "question": "Was ist das Standesamt?",
+    "options": {
+      "A": "eine Behörde für Gerichtsverfahren",
+      "B": "eine Behörde, die Geburten, Heiraten und Sterbefälle beurkundet",
+      "C": "eine Behörde für Staatsangehörigkeit",
+      "D": "eine Behörde für Schulen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 95,
+    "question": "Was ist eine Zivilehe in Deutschland?",
+    "options": {
+      "A": "eine kirchliche Heirat",
+      "B": "eine gesetzlich anerkannte Ehe, die beim Standesamt geschlossen wird",
+      "C": "eine informelle Partnerschaft",
+      "D": "eine traditionelle Heirat"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 96,
+    "question": "In welchem Alter darf man in Deutschland heiraten?",
+    "options": {
+      "A": "ab 16 Jahren",
+      "B": "ab 18 Jahren",
+      "C": "ab 20 Jahren",
+      "D": "ab 21 Jahren"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 97,
+    "question": "Was versteht man unter Erbschaftsrecht?",
+    "options": {
+      "A": "das Recht, Steuern zu zahlen",
+      "B": "die Regeln, die bestimmen, was nach dem Tod einer Person mit ihrem Vermögen passiert",
+      "C": "das Recht auf staatliche Unterstützung",
+      "D": "die Regeln für die Erbschaft von Titeln"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 98,
+    "question": "Was ist das Kindergeld in Deutschland?",
+    "options": {
+      "A": "Geld für Kinderbetreuung",
+      "B": "eine staatliche Unterstützung für Familien mit Kindern",
+      "C": "Geld für Schulbücher",
+      "D": "eine Unterstützung für Alleinerziehende"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 99,
+    "question": "Was ist Elterngeld?",
+    "options": {
+      "A": "Geld für die Ausbildung der Eltern",
+      "B": "staatliche Unterstützung für Eltern, die nach der Geburt eines Kindes zu Hause bleiben",
+      "C": "Geld für die Rente der Eltern",
+      "D": "eine Unterstützung für ältere Menschen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 100,
+    "question": "Was ist die Pflegeversicherung?",
+    "options": {
+      "A": "eine Versicherung für Haushaltsgeräte",
+      "B": "eine Versicherung, die bei Pflegebedürftigkeit Unterstützung leistet",
+      "C": "eine Versicherung für Krankenhausaufenthalte",
+      "D": "eine Versicherung für ältere Gebäude"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 101,
+    "question": "Was ist die Unfallversicherung?",
+    "options": {
+      "A": "eine freiwillige Versicherung",
+      "B": "eine gesetzliche Versicherung, die bei Arbeitsunfällen und Berufskrankheiten zahlt",
+      "C": "eine Versicherung für Verkehrsunfälle",
+      "D": "eine Versicherung für Sportunfälle"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 102,
+    "question": "In welchem Dokument steht, was ein Arbeitgeber von einem Arbeitnehmer erwartet?",
+    "options": {
+      "A": "im Personalausweis",
+      "B": "im Arbeitsvertrag",
+      "C": "im Zeugnis",
+      "D": "im Mietvertrag"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 103,
+    "question": "Was ist ein Zeugnis im Arbeitsleben?",
+    "options": {
+      "A": "ein Schulzeugnis",
+      "B": "eine schriftliche Beurteilung der Arbeitsleistung durch den Arbeitgeber",
+      "C": "eine Bestätigung der Staatsangehörigkeit",
+      "D": "ein Berufsabschluss"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 104,
+    "question": "Was ist der Kündigungsschutz?",
+    "options": {
+      "A": "Schutz vor Einbruch",
+      "B": "gesetzlicher Schutz vor ungerechtfertigter Kündigung",
+      "C": "Schutz bei einem Unfall",
+      "D": "Schutz vor einer Steuererhöhung"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 105,
+    "question": "Wer trägt in Deutschland die Verantwortung für den Umweltschutz?",
+    "options": {
+      "A": "nur der Staat",
+      "B": "der Staat, Unternehmen und jeder einzelne Bürger",
+      "C": "nur die Unternehmen",
+      "D": "nur die Bürger"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 106,
+    "question": "Was versteht man unter dem Prinzip der Nachhaltigkeit?",
+    "options": {
+      "A": "möglichst viel Ressourcen verbrauchen",
+      "B": "die Bedürfnisse der heutigen Generation erfüllen, ohne die Möglichkeiten zukünftiger Generationen zu beeinträchtigen",
+      "C": "so wenig wie möglich verbrauchen",
+      "D": "immer mehr produzieren"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 107,
+    "question": "Was ist Mülltrennung?",
+    "options": {
+      "A": "das Verbrennen von Müll",
+      "B": "das Sortieren von Abfall in verschiedene Kategorien für das Recycling",
+      "C": "das Sammeln von Müll an öffentlichen Plätzen",
+      "D": "die Entsorgung von Müll im Ausland"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 108,
+    "question": "Was ist die Aufgabe des Bundesumweltamts?",
+    "options": {
+      "A": "Gesetze zu verabschieden",
+      "B": "Umweltschutzfragen zu untersuchen und die Bundesregierung zu beraten",
+      "C": "Unternehmen zu kontrollieren",
+      "D": "Verbraucher zu beraten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 109,
+    "question": "Welches ist in Deutschland das wichtigste christliche Fest?",
+    "options": {
+      "A": "Pfingsten",
+      "B": "Weihnachten",
+      "C": "Mariä Himmelfahrt",
+      "D": "Allerheiligen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 110,
+    "question": "Wann wird in Deutschland Weihnachten gefeiert?",
+    "options": {
+      "A": "am 5. und 6. Dezember",
+      "B": "am 24., 25. und 26. Dezember",
+      "C": "am 31. Dezember",
+      "D": "am 6. Januar"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 111,
+    "question": "Was feiert man in Deutschland am 3. Oktober?",
+    "options": {
+      "A": "den Tag der Menschenrechte",
+      "B": "den Tag der Deutschen Einheit",
+      "C": "den Nationalfeiertag",
+      "D": "den Tag der Arbeit"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 112,
+    "question": "Was ist der 1. Mai in Deutschland?",
+    "options": {
+      "A": "ein religiöser Feiertag",
+      "B": "der Tag der Arbeit (gesetzlicher Feiertag)",
+      "C": "der Nationalfeiertag",
+      "D": "ein regionaler Feiertag"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 113,
+    "question": "Was wird am 9. November in Deutschland gedacht?",
+    "options": {
+      "A": "dem Ende des Zweiten Weltkriegs",
+      "B": "dem Fall der Berliner Mauer und der Pogromnacht von 1938",
+      "C": "der Gründung der Bundesrepublik",
+      "D": "der Wiedervereinigung"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 114,
+    "question": "Was ist der Bundestag?",
+    "options": {
+      "A": "die Regierung Deutschlands",
+      "B": "das gewählte Parlament auf Bundesebene",
+      "C": "die Vertretung der Bundesländer",
+      "D": "das höchste Gericht Deutschlands"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 115,
+    "question": "Wer kann in Deutschland Parteien gründen?",
+    "options": {
+      "A": "nur deutsche Staatsbürger",
+      "B": "jeder, der die Voraussetzungen des Parteiengesetzes erfüllt",
+      "C": "nur Personen mit Hochschulabschluss",
+      "D": "nur Personen über 30 Jahre"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 116,
+    "question": "Was ist eine Koalition?",
+    "options": {
+      "A": "eine Partei mit sehr vielen Mitgliedern",
+      "B": "ein Bündnis von mehreren Parteien zur gemeinsamen Regierung",
+      "C": "eine Interessengruppe außerhalb des Parlaments",
+      "D": "ein Zusammenschluss von Gewerkschaften"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 117,
+    "question": "Was ist eine Opposition?",
+    "options": {
+      "A": "die Regierung",
+      "B": "Parteien im Parlament, die nicht Teil der Regierung sind",
+      "C": "eine politische Bewegung außerhalb des Parlaments",
+      "D": "das Volk"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 118,
+    "question": "Was ist eine Volkspartei?",
+    "options": {
+      "A": "eine Partei, die vom Volk direkt regiert wird",
+      "B": "eine Partei, die breite Bevölkerungsschichten ansprechen will",
+      "C": "eine kommunistische Partei",
+      "D": "eine Partei für Arbeiter"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 119,
+    "question": "Was ist Lobbyismus?",
+    "options": {
+      "A": "eine Form der Demokratie",
+      "B": "die Einflussnahme von Interessengruppen auf politische Entscheidungen",
+      "C": "eine Art des Journalismus",
+      "D": "eine Form der Bürgerbeteiligung"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 120,
+    "question": "Welche Aufgabe hat der Bundespräsident in Deutschland?",
+    "options": {
+      "A": "Er führt die Regierung.",
+      "B": "Er ist das Staatsoberhaupt und repräsentiert Deutschland.",
+      "C": "Er leitet das Parlament.",
+      "D": "Er ist Oberbefehlshaber der Bundeswehr."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 121,
+    "question": "Wie lange ist die Amtszeit des deutschen Bundespräsidenten?",
+    "options": {
+      "A": "3 Jahre",
+      "B": "4 Jahre",
+      "C": "5 Jahre",
+      "D": "6 Jahre"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 122,
+    "question": "Wie oft kann ein Bundespräsident in Deutschland wiedergewählt werden?",
+    "options": {
+      "A": "gar nicht",
+      "B": "einmal",
+      "C": "zweimal",
+      "D": "unbegrenzt"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 123,
+    "question": "Wer wählt den Bundespräsidenten?",
+    "options": {
+      "A": "das Volk direkt",
+      "B": "die Bundesversammlung",
+      "C": "der Bundestag",
+      "D": "der Bundesrat"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 124,
+    "question": "Wer ist der Oberbefehlshaber der Bundeswehr im Kriegsfall?",
+    "options": {
+      "A": "der Bundespräsident",
+      "B": "der Bundesverteidigungsminister",
+      "C": "der Bundeskanzler",
+      "D": "der Generalinspekteur der Bundeswehr"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 125,
+    "question": "Was ist die Bundeswehr?",
+    "options": {
+      "A": "die Polizei Deutschlands",
+      "B": "die deutschen Streitkräfte (Militär)",
+      "C": "der Grenzschutz Deutschlands",
+      "D": "die Feuerwehr auf Bundesebene"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 126,
+    "question": "Deutschland ist Mitglied der NATO. Was bedeutet das?",
+    "options": {
+      "A": "Deutschland muss immer Krieg führen.",
+      "B": "Deutschland ist Teil eines Verteidigungsbündnisses.",
+      "C": "Deutschland muss seine Grenzen alleine schützen.",
+      "D": "Deutschland hat keine eigene Armee mehr."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 127,
+    "question": "Was ist die Europäische Union?",
+    "options": {
+      "A": "eine Militärallianz",
+      "B": "ein Zusammenschluss europäischer Staaten für wirtschaftliche und politische Zusammenarbeit",
+      "C": "eine Freihandelszone",
+      "D": "ein Staatenbund ohne eigene Gesetze"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 128,
+    "question": "Wie viele Abgeordnete hat der Deutsche Bundestag mindestens?",
+    "options": {
+      "A": "498",
+      "B": "598",
+      "C": "698",
+      "D": "798"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 129,
+    "question": "Wie wird die Bundesregierung gebildet?",
+    "options": {
+      "A": "durch direkte Volkswahl",
+      "B": "durch Wahl des Bundeskanzlers durch den Bundestag und Ernennung der Minister durch den Bundespräsidenten",
+      "C": "durch Ernennung durch den Bundespräsidenten alleine",
+      "D": "durch Wahl durch den Bundesrat"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 130,
+    "question": "Was ist das konstruktive Misstrauensvotum?",
+    "options": {
+      "A": "eine Abstimmung zur Abwahl des Bundespräsidenten",
+      "B": "eine Möglichkeit des Bundestags, den Bundeskanzler abzuwählen, indem gleichzeitig ein neuer gewählt wird",
+      "C": "eine Abstimmung über ein Gesetz",
+      "D": "eine Möglichkeit des Volkes, die Regierung abzusetzen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 131,
+    "question": "Was ist die Fünf-Prozent-Hürde bei deutschen Wahlen?",
+    "options": {
+      "A": "Eine Partei muss mindestens 5% aller Stimmen erhalten, um in den Bundestag einzuziehen.",
+      "B": "Eine Partei muss mindestens 5% Mitglieder haben.",
+      "C": "Eine Partei muss mindestens 5 Abgeordnete aufstellen.",
+      "D": "Eine Partei muss mindestens 5 Jahre alt sein."
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 132,
+    "question": "Was ist eine Direktkandidatur bei der Bundestagswahl?",
+    "options": {
+      "A": "eine Möglichkeit, direkt für den Bundestag zu kandidieren, ohne Partei",
+      "B": "ein Kandidat, der in einem Wahlkreis direkt gewählt wird",
+      "C": "eine Kandidatur über eine Parteiliste",
+      "D": "eine Kandidatur für das Amt des Bundespräsidenten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 133,
+    "question": "Wann hat Deutschland zuletzt einen Krieg begonnen?",
+    "options": {
+      "A": "1870",
+      "B": "1914",
+      "C": "1939",
+      "D": "1950"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 134,
+    "question": "Was ist der Verfassungsschutz?",
+    "options": {
+      "A": "ein Gericht, das die Verfassung schützt",
+      "B": "ein Geheimdienst, der verfassungsfeindliche Bestrebungen beobachtet",
+      "C": "eine Behörde, die das Grundgesetz ändern kann",
+      "D": "eine Polizeibehörde"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 135,
+    "question": "Was ist der Bundesnachrichtendienst (BND)?",
+    "options": {
+      "A": "ein Medienunternehmen",
+      "B": "der Auslandsgeheimdienst Deutschlands",
+      "C": "ein Inlandsgeheimdienst",
+      "D": "eine Bundesbehörde für Datenschutz"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 136,
+    "question": "Wofür steht der Begriff 'Rechtsstaat'?",
+    "options": {
+      "A": "für einen Staat, in dem die Reichen regieren",
+      "B": "für einen Staat, in dem alle an Gesetze gebunden sind, auch der Staat selbst",
+      "C": "für einen Staat mit vielen Gesetzen",
+      "D": "für einen Staat mit strengen Strafen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 137,
+    "question": "Was bedeutet die Unschuldsvermutung?",
+    "options": {
+      "A": "Jeder ist schuldig, bis das Gegenteil bewiesen ist.",
+      "B": "Jeder gilt als unschuldig, bis seine Schuld bewiesen ist.",
+      "C": "Niemand kann für Taten bestraft werden.",
+      "D": "Jeder muss seine Unschuld selbst beweisen."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 138,
+    "question": "Was ist ein Rechtsmittel?",
+    "options": {
+      "A": "eine Maßnahme der Polizei",
+      "B": "eine Möglichkeit, gegen eine Gerichtsentscheidung vorzugehen",
+      "C": "eine staatliche Unterstützung",
+      "D": "eine Maßnahme des Gesundheitswesens"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 139,
+    "question": "Was ist ein Anwalt?",
+    "options": {
+      "A": "ein Staatsbeamter",
+      "B": "ein juristisch ausgebildeter Berater und Vertreter in Rechtsangelegenheiten",
+      "C": "ein Richter",
+      "D": "ein Staatsanwalt"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 140,
+    "question": "Wann können Kinder in Deutschland strafmündig werden?",
+    "options": {
+      "A": "ab 10 Jahren",
+      "B": "ab 14 Jahren",
+      "C": "ab 16 Jahren",
+      "D": "ab 18 Jahren"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 141,
+    "question": "Was ist das Jugendstrafrecht?",
+    "options": {
+      "A": "das Strafrecht für Erwachsene",
+      "B": "besondere Strafvorschriften für Jugendliche und Heranwachsende",
+      "C": "das Recht der Jugendlichen auf Bildung",
+      "D": "Vorschriften für Jugendschutz in der Öffentlichkeit"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 142,
+    "question": "Was bedeutet Datenschutz?",
+    "options": {
+      "A": "der Schutz von Computerdaten",
+      "B": "der Schutz persönlicher Daten vor unbefugter Nutzung",
+      "C": "der Schutz von Staatsgeheimnissen",
+      "D": "der Schutz von Unternehmensdaten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 143,
+    "question": "Wer ist der Bundesbeauftragte für den Datenschutz?",
+    "options": {
+      "A": "ein Richter des Bundesverfassungsgerichts",
+      "B": "eine unabhängige Behörde, die den Datenschutz überwacht",
+      "C": "ein Minister der Bundesregierung",
+      "D": "ein Mitglied des Bundestags"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 144,
+    "question": "Was ist das Recht auf informationelle Selbstbestimmung?",
+    "options": {
+      "A": "das Recht, im Internet anonym zu sein",
+      "B": "das Recht, über die eigenen persönlichen Daten zu bestimmen",
+      "C": "das Recht, keine persönlichen Informationen zu haben",
+      "D": "das Recht, Informationen vom Staat zu verlangen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 145,
+    "question": "Was ist Diskriminierung?",
+    "options": {
+      "A": "eine Form des Lobes",
+      "B": "die ungleiche, schlechtere Behandlung von Menschen aufgrund von Merkmalen wie Herkunft, Geschlecht, Religion",
+      "C": "eine Form des Wettbewerbs",
+      "D": "eine politische Meinungsverschiedenheit"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 146,
+    "question": "Was ist das Allgemeine Gleichbehandlungsgesetz (AGG)?",
+    "options": {
+      "A": "ein Gesetz für gleiche Löhne",
+      "B": "ein Gesetz zum Schutz vor Diskriminierung",
+      "C": "ein Gesetz für Chancengleichheit in der Bildung",
+      "D": "ein Gesetz für gleiche Wahlrechte"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 147,
+    "question": "Was ist Rassismus?",
+    "options": {
+      "A": "die Unterscheidung von Menschen nach ihrer Sprache",
+      "B": "die Diskriminierung von Menschen aufgrund ihrer ethnischen Herkunft oder Hautfarbe",
+      "C": "die Unterscheidung von Menschen nach ihrer Religion",
+      "D": "die Diskriminierung von Menschen nach ihrem Alter"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 148,
+    "question": "Was ist Sexismus?",
+    "options": {
+      "A": "Diskriminierung aufgrund der Nationalität",
+      "B": "Diskriminierung aufgrund des Geschlechts",
+      "C": "Diskriminierung aufgrund des Alters",
+      "D": "Diskriminierung aufgrund der Religion"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 149,
+    "question": "Was bedeutet Chancengleichheit?",
+    "options": {
+      "A": "alle erhalten die gleiche Menge an Geld",
+      "B": "alle Menschen haben die gleichen Möglichkeiten, unabhängig von Herkunft, Geschlecht oder anderen Merkmalen",
+      "C": "alle Menschen werden gleich behandelt",
+      "D": "alle Menschen haben das gleiche Einkommen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 150,
+    "question": "Was ist Toleranz?",
+    "options": {
+      "A": "die Ablehnung anderer Meinungen",
+      "B": "die Akzeptanz von Verschiedenheit und anderen Meinungen",
+      "C": "die Gleichgültigkeit gegenüber anderen",
+      "D": "die Überlegenheit der eigenen Meinung"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 151,
+    "question": "Was ist Pluralismus?",
+    "options": {
+      "A": "das Vorherrschen einer Meinung",
+      "B": "das Nebeneinander verschiedener Meinungen, Gruppen und Interessen",
+      "C": "die Gleichheit aller Bürger",
+      "D": "die Einheit der Nation"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 152,
+    "question": "Was ist die Aufgabe der Medien in der Demokratie?",
+    "options": {
+      "A": "die Regierung zu unterstützen",
+      "B": "als vierte Gewalt die Bevölkerung zu informieren und Macht zu kontrollieren",
+      "C": "Werbung zu schalten",
+      "D": "Gesetze zu machen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 153,
+    "question": "Was ist öffentlich-rechtlicher Rundfunk?",
+    "options": {
+      "A": "ein privater Fernsehsender",
+      "B": "staatlich gegründete, aber redaktionell unabhängige Rundfunkanstalten",
+      "C": "ein staatlicher Propagandasender",
+      "D": "ein kommerzieller Sender"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 154,
+    "question": "Wofür steht ARD?",
+    "options": {
+      "A": "Allgemeine Rundfunk Deutschlands",
+      "B": "Arbeitsgemeinschaft der öffentlich-rechtlichen Rundfunkanstalten der Bundesrepublik Deutschland",
+      "C": "Allgemeiner Rundfunk Deutschland",
+      "D": "Arbeitsgemeinschaft Rundfunk Deutschland"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 155,
+    "question": "Was ist Fake News?",
+    "options": {
+      "A": "Berichte über ausländische Nachrichten",
+      "B": "absichtlich falsche oder irreführende Informationen",
+      "C": "Berichte ohne Bilder",
+      "D": "anonyme Nachrichten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 156,
+    "question": "Wann wurde das Grundgesetz in Kraft gesetzt?",
+    "options": {
+      "A": "23. April 1949",
+      "B": "23. Mai 1949",
+      "C": "3. Oktober 1990",
+      "D": "8. Mai 1945"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 157,
+    "question": "Welches ist das erste Grundrecht im deutschen Grundgesetz?",
+    "options": {
+      "A": "das Recht auf Eigentum",
+      "B": "die Unantastbarkeit der Menschenwürde",
+      "C": "das Recht auf Meinungsfreiheit",
+      "D": "das Recht auf Leben"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 158,
+    "question": "In welchem Artikel des Grundgesetzes ist das Recht auf freie Entfaltung der Persönlichkeit garantiert?",
+    "options": {
+      "A": "Artikel 1",
+      "B": "Artikel 2",
+      "C": "Artikel 3",
+      "D": "Artikel 4"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 159,
+    "question": "Was ist ein Bundestag-Abgeordneter?",
+    "options": {
+      "A": "ein Mitglied der Bundesregierung",
+      "B": "ein gewähltes Mitglied des deutschen Parlaments",
+      "C": "ein Beamter des Bundes",
+      "D": "ein Mitglied des Bundesrats"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 160,
+    "question": "Was bedeutet freies Mandat für einen Abgeordneten?",
+    "options": {
+      "A": "Er ist nur seiner Partei verpflichtet.",
+      "B": "Er ist nur seinem Gewissen verpflichtet und nicht an Weisungen gebunden.",
+      "C": "Er darf frei reisen.",
+      "D": "Er ist dem Bundespräsidenten verpflichtet."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 161,
+    "question": "Wie heißt der Regierungschef eines deutschen Bundeslandes?",
+    "options": {
+      "A": "Bürgermeister",
+      "B": "Ministerpräsident (in Stadtstaaten: Bürgermeister/Erster Bürgermeister/Regierender Bürgermeister)",
+      "C": "Gouverneur",
+      "D": "Premierminister"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 162,
+    "question": "Was ist ein Stadtrat?",
+    "options": {
+      "A": "das Parlament einer Stadt",
+      "B": "das Parlament eines Bundeslandes",
+      "C": "das Parlament des Bundes",
+      "D": "eine Behörde in der Stadt"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 163,
+    "question": "Was ist Kommunalpolitik?",
+    "options": {
+      "A": "Politik auf EU-Ebene",
+      "B": "Politik auf der Ebene von Städten und Gemeinden",
+      "C": "Politik auf Bundesebene",
+      "D": "Politik auf Landesebene"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 164,
+    "question": "Was ist eine Gemeinde?",
+    "options": {
+      "A": "ein Zusammenschluss von Bundesländern",
+      "B": "die kleinste politische Verwaltungseinheit in Deutschland",
+      "C": "ein Teil eines Bundeslandes",
+      "D": "eine Religionsgemeinschaft"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 165,
+    "question": "Welche Farbe hat das Kreuz auf der Flagge des Roten Kreuzes?",
+    "options": {
+      "A": "blau",
+      "B": "rot",
+      "C": "grün",
+      "D": "schwarz"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 166,
+    "question": "Was ist die Aufgabe des Deutschen Roten Kreuzes (DRK)?",
+    "options": {
+      "A": "die Sicherheit der Grenzen",
+      "B": "humanitäre Hilfe, Katastrophenschutz und medizinische Unterstützung",
+      "C": "Umweltschutz",
+      "D": "Bekämpfung von Kriminalität"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 167,
+    "question": "Was ist der ADAC?",
+    "options": {
+      "A": "ein Autoversicherungsunternehmen",
+      "B": "ein Automobilclub, der Mitgliedern bei Autopannen hilft",
+      "C": "eine staatliche Verkehrsbehörde",
+      "D": "ein Autohersteller"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 168,
+    "question": "Was ist Heimat?",
+    "options": {
+      "A": "nur das Geburtsland",
+      "B": "der Ort oder das Land, mit dem man sich verbunden fühlt und wo man sich zu Hause fühlt",
+      "C": "nur das Land, in dem man die Staatsbürgerschaft hat",
+      "D": "nur das Land, in dem man wohnt"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 169,
+    "question": "Was ist eine multikulturelle Gesellschaft?",
+    "options": {
+      "A": "eine Gesellschaft mit einer einheitlichen Kultur",
+      "B": "eine Gesellschaft, in der Menschen verschiedener Kulturen und Herkunft zusammenleben",
+      "C": "eine Gesellschaft ohne Regeln",
+      "D": "eine Gesellschaft ohne Religionen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 170,
+    "question": "Was bedeutet Zensur?",
+    "options": {
+      "A": "die staatliche Kontrolle und Einschränkung von Information und Medien",
+      "B": "die freie Berichterstattung",
+      "C": "die Bewertung von Filmen und Büchern",
+      "D": "die Prüfung von Nachrichten durch Journalisten"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 171,
+    "question": "Was ist eine Diktatur?",
+    "options": {
+      "A": "eine Staatsform, in der das Volk regiert",
+      "B": "eine Staatsform, in der eine Person oder Gruppe alle Macht hat und keine Opposition duldet",
+      "C": "eine Staatsform mit einem starken Parlament",
+      "D": "eine Staatsform mit einem schwachen Staat"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 172,
+    "question": "Was ist Extremismus?",
+    "options": {
+      "A": "eine gemäßigte politische Haltung",
+      "B": "politische oder religiöse Überzeugungen, die die freiheitlich-demokratische Grundordnung ablehnen",
+      "C": "eine Form des Sports",
+      "D": "eine religiöse Gruppe"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 173,
+    "question": "Was ist Terrorismus?",
+    "options": {
+      "A": "eine Form der Protestbewegung",
+      "B": "die systematische Anwendung von Gewalt aus politischen oder religiösen Motiven",
+      "C": "eine Form des Krieges zwischen Staaten",
+      "D": "eine kriminelle Organisation"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 174,
+    "question": "Was ist die Aufgabe des Bundeskriminalamts (BKA)?",
+    "options": {
+      "A": "die Überwachung von Politikern",
+      "B": "die Bekämpfung schwerer Kriminalität und des Terrorismus in Deutschland",
+      "C": "die Kontrolle der Grenzen",
+      "D": "die Ausstellung von Personalausweisen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 175,
+    "question": "Was ist das Bundesamt für Sicherheit in der Informationstechnik (BSI)?",
+    "options": {
+      "A": "ein Unternehmen für IT-Sicherheit",
+      "B": "eine staatliche Behörde für den Schutz der Informationssicherheit in Deutschland",
+      "C": "eine Behörde für den Datenschutz",
+      "D": "ein Forschungsinstitut für Informatik"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 176,
+    "question": "Was ist die Bundesagentur für Arbeit?",
+    "options": {
+      "A": "ein staatlicher Arbeitgeber",
+      "B": "eine staatliche Institution, die Menschen bei der Jobsuche unterstützt und Arbeitslosengeld auszahlt",
+      "C": "eine Gewerkschaft",
+      "D": "ein Arbeitgeberverband"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 177,
+    "question": "Was ist Sozialhilfe?",
+    "options": {
+      "A": "Unterstützung für ältere Menschen",
+      "B": "staatliche finanzielle Unterstützung für Menschen, die sich selbst nicht versorgen können",
+      "C": "Unterstützung für Studenten",
+      "D": "Unterstützung für Familien mit Kindern"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 178,
+    "question": "Was ist das Bürgergeld?",
+    "options": {
+      "A": "Geld für jeden Bürger",
+      "B": "eine staatliche Grundsicherungsleistung für Langzeitarbeitslose und Bedürftige",
+      "C": "ein Bonus für Steuerzahler",
+      "D": "Geld für gemeinnützige Arbeit"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 179,
+    "question": "Was versteht man unter dem Solidaritätsprinzip in der Sozialversicherung?",
+    "options": {
+      "A": "Jeder zahlt genau so viel, wie er selbst verbraucht.",
+      "B": "Starke helfen Schwachen: Beiträge werden nach Einkommen berechnet, Leistungen nach Bedarf.",
+      "C": "Nur Arme zahlen Beiträge.",
+      "D": "Nur Reiche erhalten Leistungen."
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 180,
+    "question": "Was ist eine Einkommenssteuer?",
+    "options": {
+      "A": "eine Steuer auf Waren und Dienstleistungen",
+      "B": "eine Steuer, die auf das Einkommen von Personen erhoben wird",
+      "C": "eine Steuer auf Unternehmensgewinne",
+      "D": "eine Steuer auf Grundstücke"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 181,
+    "question": "Was ist die Mehrwertsteuer?",
+    "options": {
+      "A": "eine Steuer auf das Einkommen",
+      "B": "eine Steuer auf den Konsum von Waren und Dienstleistungen",
+      "C": "eine Steuer auf Erbschaften",
+      "D": "eine Steuer auf Immobilien"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 182,
+    "question": "Wie hoch ist der normale Mehrwertsteuersatz in Deutschland?",
+    "options": {
+      "A": "7%",
+      "B": "15%",
+      "C": "19%",
+      "D": "21%"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 183,
+    "question": "Was ist eine GmbH?",
+    "options": {
+      "A": "eine staatliche Organisation",
+      "B": "eine Gesellschaft mit beschränkter Haftung (eine Form des Unternehmens)",
+      "C": "eine gemeinnützige Organisation",
+      "D": "eine öffentliche Behörde"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 184,
+    "question": "Was ist eine AG (Aktiengesellschaft)?",
+    "options": {
+      "A": "eine staatliche Organisation",
+      "B": "ein Unternehmen, das in Aktien aufgeteilt ist",
+      "C": "eine Arbeitsgruppe",
+      "D": "eine gemeinnützige Organisation"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 185,
+    "question": "Was ist die Handelskammer?",
+    "options": {
+      "A": "eine staatliche Behörde",
+      "B": "eine Interessenvertretung für Unternehmen",
+      "C": "eine Gewerkschaft",
+      "D": "ein Marktplatz"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 186,
+    "question": "Was ist das Handwerk in Deutschland?",
+    "options": {
+      "A": "Arbeit in Fabriken",
+      "B": "Berufe, die handwerkliche Fähigkeiten erfordern, wie Bäcker, Tischler oder Elektriker",
+      "C": "Arbeit in der Landwirtschaft",
+      "D": "Arbeit im öffentlichen Dienst"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 187,
+    "question": "Was ist der Deutsche Gewerkschaftsbund (DGB)?",
+    "options": {
+      "A": "ein Arbeitgeberverband",
+      "B": "der Dachverband der deutschen Gewerkschaften",
+      "C": "eine staatliche Behörde",
+      "D": "eine politische Partei"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 188,
+    "question": "Was ist Streik?",
+    "options": {
+      "A": "die Kündigung von Arbeitnehmern",
+      "B": "die Arbeitsniederlegung von Arbeitnehmern zur Durchsetzung von Forderungen",
+      "C": "eine Demonstration",
+      "D": "ein Protest von Studenten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 189,
+    "question": "Was ist Tarifautonomie?",
+    "options": {
+      "A": "das Recht des Staates, Löhne festzusetzen",
+      "B": "das Recht von Gewerkschaften und Arbeitgebern, Löhne und Arbeitsbedingungen ohne staatlichen Eingriff zu regeln",
+      "C": "das Recht der Arbeitnehmer, Löhne selbst zu bestimmen",
+      "D": "das Recht der Unternehmen, Löhne einseitig festzusetzen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 190,
+    "question": "Was ist die Gewerbefreiheit?",
+    "options": {
+      "A": "das Recht, kein Gewerbe anmelden zu müssen",
+      "B": "das Recht, ein Gewerbe ohne besondere staatliche Erlaubnis zu betreiben",
+      "C": "das Recht auf staatliche Förderung für Unternehmen",
+      "D": "das Recht auf steuerfreie Gewinne"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 191,
+    "question": "Was ist Verbraucherschutz?",
+    "options": {
+      "A": "der Schutz von Unternehmen vor Betrug",
+      "B": "der rechtliche Schutz von Käufern gegenüber Verkäufern",
+      "C": "der Schutz der Umwelt vor Verbrauch",
+      "D": "der Schutz staatlicher Ressourcen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 192,
+    "question": "Was ist das Widerrufsrecht bei Online-Käufen?",
+    "options": {
+      "A": "das Recht, niemals online zu kaufen",
+      "B": "das Recht, einen Online-Kauf innerhalb einer Frist ohne Angabe von Gründen rückgängig zu machen",
+      "C": "das Recht, Preise zu verhandeln",
+      "D": "das Recht auf kostenlose Lieferung"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 193,
+    "question": "Was ist eine Reklamation?",
+    "options": {
+      "A": "eine Werbung für ein Produkt",
+      "B": "eine Beschwerde über ein defektes oder mangelhaftes Produkt",
+      "C": "eine Anfrage nach einem Produkt",
+      "D": "ein Antrag auf Rabatt"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 194,
+    "question": "Was ist Insolvenz?",
+    "options": {
+      "A": "ein sehr erfolgreiches Unternehmen",
+      "B": "die Zahlungsunfähigkeit einer Person oder eines Unternehmens",
+      "C": "eine staatliche Förderung",
+      "D": "eine Form der Steuerhinterziehung"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 195,
+    "question": "Was versteht man unter sozialer Marktwirtschaft?",
+    "options": {
+      "A": "eine reine Planwirtschaft",
+      "B": "eine Wirtschaftsordnung, die freien Markt mit sozialem Ausgleich verbindet",
+      "C": "eine reine Marktwirtschaft ohne staatliche Eingriffe",
+      "D": "eine staatlich gelenkte Wirtschaft"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 196,
+    "question": "Was ist Inflation?",
+    "options": {
+      "A": "der Anstieg des Wirtschaftswachstums",
+      "B": "der allgemeine Anstieg des Preisniveaus",
+      "C": "die Zunahme der Geldmenge ohne Preissteigerung",
+      "D": "der Rückgang von Arbeitslosigkeit"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 197,
+    "question": "Was ist die Europäische Zentralbank (EZB)?",
+    "options": {
+      "A": "die Bank für den europäischen Handel",
+      "B": "die Zentralbank des Euro-Währungsgebiets, die die Geldpolitik der EU steuert",
+      "C": "eine private Bank in Europa",
+      "D": "die Entwicklungsbank der EU"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 198,
+    "question": "Was ist der Export?",
+    "options": {
+      "A": "die Einfuhr von Waren aus dem Ausland",
+      "B": "die Ausfuhr von Waren in das Ausland",
+      "C": "der Handel innerhalb Deutschlands",
+      "D": "die Produktion von Waren für den Binnenmarkt"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 199,
+    "question": "Was ist ein Embargo?",
+    "options": {
+      "A": "eine Handelsförderung",
+      "B": "ein offizielles Handelsverbot gegen ein bestimmtes Land",
+      "C": "ein Handelsabkommen",
+      "D": "eine Subvention für Exporte"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 200,
+    "question": "Was ist der Klimawandel?",
+    "options": {
+      "A": "saisonale Wetterveränderungen",
+      "B": "die langfristige Veränderung der globalen Klimabedingungen, hauptsächlich durch menschliche Aktivitäten",
+      "C": "Wetterphänomene wie Stürme",
+      "D": "natürliche Klimazyklen der Erde"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 201,
+    "question": "Was ist erneuerbare Energie?",
+    "options": {
+      "A": "Energie aus Kohle",
+      "B": "Energie aus natürlichen Quellen wie Sonne, Wind und Wasser, die sich ständig erneuern",
+      "C": "Energie aus Atomkraft",
+      "D": "Energie aus Erdöl"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 202,
+    "question": "Wann hat Deutschland seine letzten Atomkraftwerke abgeschaltet?",
+    "options": {
+      "A": "2019",
+      "B": "2021",
+      "C": "2023",
+      "D": "2025"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 203,
+    "question": "Was ist die Energiewende in Deutschland?",
+    "options": {
+      "A": "der Wechsel von erneuerbaren zu fossilen Energiequellen",
+      "B": "der Übergang von fossilen Brennstoffen und Atomkraft zu erneuerbaren Energien",
+      "C": "die Erhöhung der Energiepreise",
+      "D": "die Reduzierung des Energieverbrauchs"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 204,
+    "question": "Was ist Gentrifizierung?",
+    "options": {
+      "A": "die Modernisierung von Gebäuden",
+      "B": "der Prozess, bei dem wohlhabendere Bevölkerungsgruppen in einkommensschwache Stadtteile ziehen und diese verändern",
+      "C": "der Bau neuer Wohnviertel",
+      "D": "die Verdrängung von Industrie aus Städten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 205,
+    "question": "Was ist ein sozialer Brennpunkt?",
+    "options": {
+      "A": "ein Stadtteil mit vielen Freizeitmöglichkeiten",
+      "B": "ein Stadtteil mit vielen sozialen Problemen wie Armut, Arbeitslosigkeit oder Kriminalität",
+      "C": "ein Stadtteil für soziale Einrichtungen",
+      "D": "ein Stadtteil mit gutem Bildungsangebot"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 206,
+    "question": "Was ist Stadtentwicklung?",
+    "options": {
+      "A": "der Bau neuer Städte",
+      "B": "die Planung und Gestaltung der Entwicklung von Städten und Gemeinden",
+      "C": "die Verwaltung von Städten",
+      "D": "die Finanzierung von städtischen Projekten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 207,
+    "question": "Was ist öffentlicher Nahverkehr (ÖPNV)?",
+    "options": {
+      "A": "private Taxidienste",
+      "B": "Bus, U-Bahn, S-Bahn und Tram, die öffentlich zugänglich sind",
+      "C": "staatliche Fernzüge",
+      "D": "private Carsharing-Dienste"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 208,
+    "question": "Was ist das Deutschlandticket?",
+    "options": {
+      "A": "ein Reisepass für Deutschland",
+      "B": "ein Ticket für den gesamten öffentlichen Nahverkehr in Deutschland zu einem günstigen Monatspreis",
+      "C": "ein Ticket für Fernzüge",
+      "D": "ein Rabatt für Touristen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 209,
+    "question": "Was sind die Menschenrechte?",
+    "options": {
+      "A": "Rechte für Staatsbürger",
+      "B": "universelle Rechte, die jedem Menschen zustehen, unabhängig von Nationalität oder Herkunft",
+      "C": "Rechte, die vom Staat verliehen werden",
+      "D": "Rechte für erwachsene Menschen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 210,
+    "question": "Was ist die Allgemeine Erklärung der Menschenrechte?",
+    "options": {
+      "A": "ein deutsches Gesetz",
+      "B": "ein Dokument der Vereinten Nationen, das grundlegende Menschenrechte festlegt",
+      "C": "ein EU-Vertrag",
+      "D": "eine Erklärung der NATO"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 211,
+    "question": "Wann wurde die Allgemeine Erklärung der Menschenrechte verabschiedet?",
+    "options": {
+      "A": "1945",
+      "B": "1948",
+      "C": "1949",
+      "D": "1955"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 212,
+    "question": "Was sind die Vereinten Nationen (UN)?",
+    "options": {
+      "A": "eine Militärallianz",
+      "B": "eine internationale Organisation für Frieden, Sicherheit und Zusammenarbeit",
+      "C": "ein wirtschaftlicher Zusammenschluss",
+      "D": "ein Bund europäischer Staaten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 213,
+    "question": "Was ist die Aufgabe der Polizei bei Demonstrationen?",
+    "options": {
+      "A": "Demonstrationen zu verbieten",
+      "B": "die öffentliche Sicherheit zu gewährleisten und das Recht auf Versammlung zu schützen",
+      "C": "Demonstranten zu verhaften",
+      "D": "für politische Parteien zu arbeiten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 214,
+    "question": "Darf man in Deutschland ohne Anmeldung demonstrieren?",
+    "options": {
+      "A": "Ja, jederzeit und überall",
+      "B": "Nein, Versammlungen unter freiem Himmel müssen in der Regel angemeldet werden",
+      "C": "Ja, aber nur in bestimmten Städten",
+      "D": "Nein, Demonstrationen sind grundsätzlich verboten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 215,
+    "question": "Was ist eine verbotene Organisation in Deutschland?",
+    "options": {
+      "A": "eine politische Partei ohne Wähler",
+      "B": "eine Organisation, die gegen die freiheitlich-demokratische Grundordnung verstößt und vom Staat verboten wurde",
+      "C": "eine ausländische Organisation",
+      "D": "eine religiöse Gruppe"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 216,
+    "question": "Was sind die Aufgaben der Länder im deutschen Föderalismus?",
+    "options": {
+      "A": "Außenpolitik und Verteidigung",
+      "B": "Bildung, Polizei, Kultur und regionale Angelegenheiten",
+      "C": "Sozialpolitik und Steuern",
+      "D": "Wirtschaftspolitik und Handel"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 217,
+    "question": "Was regelt der Bund im deutschen Föderalismus?",
+    "options": {
+      "A": "Bildung und Polizei",
+      "B": "Außenpolitik, Verteidigung, Sozialrecht und bundesweite Gesetze",
+      "C": "Kultur und regionale Angelegenheiten",
+      "D": "Kommunale Selbstverwaltung"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 218,
+    "question": "Was ist ein Volksbegehren?",
+    "options": {
+      "A": "eine Wahl zum Parlament",
+      "B": "ein Instrument der direkten Demokratie, bei dem Bürger eine gesetzliche Regelung fordern",
+      "C": "eine Petition an die Regierung",
+      "D": "eine Befragung durch eine Partei"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 219,
+    "question": "Was ist das Bürgerbegehren?",
+    "options": {
+      "A": "eine Beschwerde gegen eine Behörde",
+      "B": "ein direktdemokratisches Instrument auf kommunaler Ebene",
+      "C": "eine Petition an den Bundestag",
+      "D": "ein Antrag auf Staatsangehörigkeit"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 220,
+    "question": "Was ist Transparenz in der Politik?",
+    "options": {
+      "A": "die Geheimhaltung von Regierungsentscheidungen",
+      "B": "die Offenheit und Nachvollziehbarkeit von politischen Entscheidungen und Prozessen",
+      "C": "die Veröffentlichung von Steuergeheimnissen",
+      "D": "die Berichterstattung über Skandale"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 221,
+    "question": "Was ist Korruption?",
+    "options": {
+      "A": "eine Form der Wirtschaftspolitik",
+      "B": "Missbrauch von Macht oder Vertrauen für persönliche Vorteile",
+      "C": "eine Art der Steuerhinterziehung",
+      "D": "eine Form des Lobbyismus"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 222,
+    "question": "Was ist Amtsmissbrauch?",
+    "options": {
+      "A": "das Nichtnutzen eines Amtes",
+      "B": "die missbräuchliche Nutzung einer Amtsstellung für private Zwecke",
+      "C": "eine Verletzung von Amtsgeheimnissen",
+      "D": "die illegale Übernahme eines Amtes"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 223,
+    "question": "Was ist das Informationsfreiheitsgesetz?",
+    "options": {
+      "A": "ein Gesetz zur Pressefreiheit",
+      "B": "ein Gesetz, das Bürgern das Recht gibt, staatliche Informationen einzusehen",
+      "C": "ein Gesetz zum Datenschutz",
+      "D": "ein Gesetz zur Meinungsfreiheit"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 224,
+    "question": "Was ist die Bundeswahl?",
+    "options": {
+      "A": "die Wahl zum Europäischen Parlament",
+      "B": "die Wahl zum Deutschen Bundestag",
+      "C": "die Wahl des Bundespräsidenten",
+      "D": "die Wahl der Landesregierungen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 225,
+    "question": "Was ist die Briefwahl?",
+    "options": {
+      "A": "das Wählen per Telefon",
+      "B": "das Wählen per Post, ohne persönlich im Wahllokal zu erscheinen",
+      "C": "das Wählen per Internet",
+      "D": "das Wählen durch einen Vertreter"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 226,
+    "question": "Wer hat in Deutschland das aktive Wahlrecht?",
+    "options": {
+      "A": "alle Einwohner Deutschlands",
+      "B": "alle deutschen Staatsangehörigen ab 18 Jahren",
+      "C": "alle EU-Bürger in Deutschland",
+      "D": "alle volljährigen Einwohner"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 227,
+    "question": "Was ist das passive Wahlrecht?",
+    "options": {
+      "A": "das Recht, gewählt zu werden",
+      "B": "das Recht, zu wählen",
+      "C": "das Recht, Wahlen zu beobachten",
+      "D": "das Recht, Wahlkampf zu machen"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": 228,
+    "question": "Was ist das Wahlgeheimnis?",
+    "options": {
+      "A": "die Geheimhaltung der Wahlergebnisse",
+      "B": "das Recht, die eigene Wahlentscheidung geheim zu halten",
+      "C": "die Geheimhaltung der Kandidaten",
+      "D": "die Anonymität der Wahlbeobachter"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 229,
+    "question": "Was ist eine Erststimme bei der Bundestagswahl?",
+    "options": {
+      "A": "die Stimme für eine Partei",
+      "B": "die Stimme für einen Direktkandidaten im Wahlkreis",
+      "C": "die erste Stimme, die man abgibt",
+      "D": "die Stimme für den Bundespräsidenten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 230,
+    "question": "Was ist eine Zweitstimme bei der Bundestagswahl?",
+    "options": {
+      "A": "die Stimme für einen lokalen Kandidaten",
+      "B": "die Stimme für eine Parteiliste, die die Sitzverteilung im Bundestag bestimmt",
+      "C": "die Stimme für den Bundesrat",
+      "D": "eine Reservestimme"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 231,
+    "question": "Wer schreibt in Deutschland die Gesetze?",
+    "options": {
+      "A": "der Bundespräsident",
+      "B": "der Bundestag (mit Beteiligung des Bundesrats)",
+      "C": "die Bundesregierung alleine",
+      "D": "das Bundesverfassungsgericht"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 232,
+    "question": "Was ist der Bundeshaushalt?",
+    "options": {
+      "A": "die Wohnungen der Bundesbehörden",
+      "B": "der Plan über Einnahmen und Ausgaben des Bundes für ein Jahr",
+      "C": "das Gehalt der Bundesbeamten",
+      "D": "die Schulden Deutschlands"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 233,
+    "question": "Was ist die Schuldenbremse?",
+    "options": {
+      "A": "ein Verbot von Schulden für Privatpersonen",
+      "B": "eine Regelung im Grundgesetz, die die Staatsverschuldung begrenzt",
+      "C": "eine Regelung für Unternehmensschulden",
+      "D": "ein Gesetz zur Kontrolle von Banken"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 234,
+    "question": "Was ist die Europäische Menschenrechtskonvention?",
+    "options": {
+      "A": "ein UN-Dokument",
+      "B": "ein Vertrag des Europarats zum Schutz der Menschenrechte in Europa",
+      "C": "ein EU-Gesetz",
+      "D": "eine Verfassung der EU"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 235,
+    "question": "Was ist der Europäische Gerichtshof für Menschenrechte (EGMR)?",
+    "options": {
+      "A": "das höchste Gericht der EU",
+      "B": "ein Gericht des Europarats, das Menschenrechtsverletzungen in Europa untersucht",
+      "C": "ein deutsches Bundesgericht",
+      "D": "ein internationales Strafgericht"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 236,
+    "question": "Was ist der Internationale Strafgerichtshof (IStGH)?",
+    "options": {
+      "A": "ein UN-Gericht für alle Länder",
+      "B": "ein internationales Gericht zur Verfolgung von Kriegsverbrechen und Verbrechen gegen die Menschlichkeit",
+      "C": "ein Gericht für internationale Handelsstreitigkeiten",
+      "D": "ein Gericht für Asylverfahren"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 237,
+    "question": "Was ist das Internationale Recht?",
+    "options": {
+      "A": "das Recht einzelner Länder",
+      "B": "Rechtsregeln, die Beziehungen zwischen Staaten und internationalen Organisationen regeln",
+      "C": "das Recht der EU",
+      "D": "das Recht für internationale Unternehmen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 238,
+    "question": "Was ist Kriegsrecht?",
+    "options": {
+      "A": "das Recht auf Krieg",
+      "B": "humanitäres Völkerrecht, das Regeln für den Krieg und den Schutz von Zivilisten festlegt",
+      "C": "das Recht der Sieger",
+      "D": "ein Notstandsrecht im Inland"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 239,
+    "question": "Was ist Völkermord?",
+    "options": {
+      "A": "ein kriegerischer Konflikt zwischen zwei Völkern",
+      "B": "die systematische Vernichtung einer Bevölkerungsgruppe aufgrund ihrer Zugehörigkeit",
+      "C": "die Vertreibung einer Bevölkerungsgruppe",
+      "D": "ein Bürgerkrieg"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 240,
+    "question": "Was ist das Rote-Kreuz-Abkommen (Genfer Konvention)?",
+    "options": {
+      "A": "ein Handelsabkommen",
+      "B": "internationale Verträge zum Schutz von Kriegsopfern und Verwundeten",
+      "C": "ein Vertrag zur Abrüstung",
+      "D": "ein Vertrag zur Flüchtlingshilfe"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 241,
+    "question": "Was ist das Recht auf Asyl?",
+    "options": {
+      "A": "das Recht auf Einwanderung",
+      "B": "das Recht auf Schutz für politisch Verfolgte in einem anderen Land",
+      "C": "das Recht auf Staatsangehörigkeit",
+      "D": "das Recht auf eine Arbeit im Ausland"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 242,
+    "question": "Was ist die Genfer Flüchtlingskonvention?",
+    "options": {
+      "A": "ein Vertrag zur Handelsregulierung",
+      "B": "ein internationales Abkommen, das die Rechte von Flüchtlingen festlegt",
+      "C": "ein Vertrag zur Abrüstung",
+      "D": "ein Abkommen über humanitäre Hilfe"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 243,
+    "question": "Was ist subsidiärer Schutz?",
+    "options": {
+      "A": "Schutz für alle Einwanderer",
+      "B": "Schutz für Menschen, die keine Flüchtlingseigenschaft haben, aber im Herkunftsland schwer gefährdet sind",
+      "C": "Schutz für Studenten im Ausland",
+      "D": "Schutz für Wirtschaftsmigranten"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 244,
+    "question": "Was ist ein sicheres Herkunftsland?",
+    "options": {
+      "A": "ein Land ohne Armut",
+      "B": "ein Land, in dem in der Regel weder Verfolgung noch Folter stattfindet",
+      "C": "ein Land mit stabiler Demokratie",
+      "D": "ein NATO-Mitglied"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 245,
+    "question": "Was ist eine Aufenthaltserlaubnis?",
+    "options": {
+      "A": "ein Dokument für Touristen",
+      "B": "ein Dokument, das Ausländern den Aufenthalt in Deutschland erlaubt",
+      "C": "ein Dokument für Deutsche im Ausland",
+      "D": "ein Reisepass"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 246,
+    "question": "Was ist eine Niederlassungserlaubnis?",
+    "options": {
+      "A": "eine befristete Aufenthaltserlaubnis",
+      "B": "eine unbefristete Erlaubnis zum Aufenthalt in Deutschland",
+      "C": "eine Arbeitserlaubnis",
+      "D": "eine Genehmigung für ein Unternehmen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 247,
+    "question": "Wann kann man in Deutschland die Staatsbürgerschaft beantragen?",
+    "options": {
+      "A": "nach 3 Jahren Aufenthalt",
+      "B": "nach mindestens 5 Jahren rechtmäßigem Aufenthalt (in besonderen Fällen früher)",
+      "C": "nach 10 Jahren Aufenthalt",
+      "D": "nach der Geburt in Deutschland"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 248,
+    "question": "Was prüft man beim Einbürgerungstest?",
+    "options": {
+      "A": "Deutschkenntnisse",
+      "B": "Kenntnisse über die Rechtsordnung, Gesellschaft und Lebensverhältnisse in Deutschland",
+      "C": "Kenntnisse der deutschen Geschichte",
+      "D": "Kenntnisse über die Bundesländer"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 249,
+    "question": "Was ist doppelte Staatsbürgerschaft?",
+    "options": {
+      "A": "zwei verschiedene Personalausweise zu haben",
+      "B": "die gleichzeitige Staatsangehörigkeit von zwei oder mehr Ländern",
+      "C": "die Staatsbürgerschaft für Kinder",
+      "D": "eine Sondergenehmigung für Ausländer"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 250,
+    "question": "Was sind typische Symbole Deutschlands?",
+    "options": {
+      "A": "Birke, Weißbrot, Karneval",
+      "B": "Bundesadler, Schwarz-Rot-Gold, Brandenburger Tor",
+      "C": "Oktoberfest, Lederhose, Bayern",
+      "D": "Fußball, Autobahn, Bier"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 251,
+    "question": "Was ist der Bundesadler?",
+    "options": {
+      "A": "der Adler auf der Flagge Österreichs",
+      "B": "das Wappentier Deutschlands",
+      "C": "ein Tier in deutschen Wäldern",
+      "D": "das Symbol des Bundesrates"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 252,
+    "question": "Was ist das Brandenburger Tor?",
+    "options": {
+      "A": "ein Stadttor in Brandenburg",
+      "B": "ein historisches Monument in Berlin, Symbol der deutschen Einheit",
+      "C": "der Eingang zum Bundestag",
+      "D": "ein Stadttor aus dem Mittelalter"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 253,
+    "question": "Was ist der Reichstag?",
+    "options": {
+      "A": "ein historischer Kaiserpalast",
+      "B": "das Gebäude des Deutschen Bundestags in Berlin",
+      "C": "ein Museum in Berlin",
+      "D": "die ehemalige Residenz des deutschen Kaisers"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 254,
+    "question": "Was ist das Holocaust-Mahnmal in Berlin?",
+    "options": {
+      "A": "ein Kriegsmuseum",
+      "B": "ein Gedenkort für die ermordeten Juden Europas",
+      "C": "ein Denkmal für gefallene Soldaten",
+      "D": "ein Monument für die Berliner Mauer"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 255,
+    "question": "Was ist das Weimarer Dreieck?",
+    "options": {
+      "A": "ein historisches Gebäude in Weimar",
+      "B": "ein Kooperationsformat zwischen Deutschland, Frankreich und Polen",
+      "C": "ein deutsch-französisches Abkommen",
+      "D": "eine Theatergruppe in Weimar"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 256,
+    "question": "Was war die Weimarer Republik?",
+    "options": {
+      "A": "ein Staat in der Neuzeit",
+      "B": "die erste parlamentarische Demokratie Deutschlands (1919-1933)",
+      "C": "ein Stadtstaat in Thüringen",
+      "D": "die Bundesrepublik nach 1945"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 257,
+    "question": "Was ist die Stasi?",
+    "options": {
+      "A": "die Polizei der DDR",
+      "B": "der Geheimdienst der DDR (Ministerium für Staatssicherheit)",
+      "C": "eine politische Partei in der DDR",
+      "D": "die Armee der DDR"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 258,
+    "question": "Was waren die Nürnberger Gesetze?",
+    "options": {
+      "A": "Gesetze für den Stadtrat Nürnberg",
+      "B": "Rassengesetze der Nationalsozialisten, die Juden diskriminierten",
+      "C": "Gesetze nach dem Zweiten Weltkrieg",
+      "D": "Handelsgesetze des Mittelalters"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 259,
+    "question": "Was waren die Nürnberger Prozesse?",
+    "options": {
+      "A": "Gerichtsverfahren gegen Kriegsverbrecher nach dem Ersten Weltkrieg",
+      "B": "Gerichtsverfahren gegen NS-Kriegsverbrecher nach dem Zweiten Weltkrieg",
+      "C": "Prozesse gegen DDR-Funktionäre nach der Wiedervereinigung",
+      "D": "Prozesse gegen Terroristen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 260,
+    "question": "Was ist der Marshallplan?",
+    "options": {
+      "A": "ein militärisches Bündnis nach dem Zweiten Weltkrieg",
+      "B": "das US-amerikanische Wirtschaftshilfeprogramm für den Wiederaufbau Europas nach dem Zweiten Weltkrieg",
+      "C": "ein Plan zur Teilung Deutschlands",
+      "D": "ein Plan der Alliierten zur Besatzung Deutschlands"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 261,
+    "question": "Was ist das Wirtschaftswunder?",
+    "options": {
+      "A": "das schnelle Wirtschaftswachstum Deutschlands nach der Wiedervereinigung",
+      "B": "das schnelle Wirtschaftswachstum Westdeutschlands in den 1950er und 1960er Jahren",
+      "C": "das Wachstum der ostdeutschen Wirtschaft",
+      "D": "der wirtschaftliche Erfolg Deutschlands in den 1990er Jahren"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 262,
+    "question": "Was ist das Grundgesetz für die Ewigkeit garantiert?",
+    "options": {
+      "A": "alle Artikel des Grundgesetzes",
+      "B": "bestimmte Grundsätze wie Menschenwürde, Demokratie und Rechtsstaat (Ewigkeitsklausel, Art. 79 Abs. 3)",
+      "C": "das Wahlrecht",
+      "D": "die Meinungsfreiheit"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 263,
+    "question": "Was ist der Deutsche Kulturrat?",
+    "options": {
+      "A": "ein staatliches Kulturministerium",
+      "B": "das Spitzengremium der Bundeskulturverbände",
+      "C": "eine staatliche Förderbehörde",
+      "D": "ein Gremium für Bildungspolitik"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 264,
+    "question": "Was versteht man unter Kulturnation?",
+    "options": {
+      "A": "ein Land mit vielen Museen",
+      "B": "eine Nation, die durch gemeinsame Sprache, Kultur und Geschichte verbunden ist",
+      "C": "ein Land mit staatlicher Kunstförderung",
+      "D": "eine Nation mit vielen Kunstwerken"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 265,
+    "question": "Welche Sprache ist in Deutschland offiziell?",
+    "options": {
+      "A": "nur Hochdeutsch",
+      "B": "Deutsch (Hochdeutsch), mit regionalen Dialekten und anerkannten Minderheitensprachen",
+      "C": "Englisch und Deutsch",
+      "D": "Deutsch, Türkisch und Russisch"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 266,
+    "question": "Welche Minderheitensprachen sind in Deutschland offiziell anerkannt?",
+    "options": {
+      "A": "Türkisch und Russisch",
+      "B": "Sorbisch, Dänisch, Friesisch, Romanes und Plattdeutsch",
+      "C": "Englisch und Französisch",
+      "D": "Polnisch und Tschechisch"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 267,
+    "question": "Wer sind die Sorben?",
+    "options": {
+      "A": "eine Einwanderergruppe aus Serbien",
+      "B": "eine slawische Minderheit in Brandenburg und Sachsen",
+      "C": "eine Minderheit in Bayern",
+      "D": "eine ostdeutsche Volksgruppe"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 268,
+    "question": "Was ist das Denkmal für die ermordeten Juden Europas?",
+    "options": {
+      "A": "ein Museum über den Holocaust",
+      "B": "ein Mahnmal in Berlin, das an die Opfer des Holocaust erinnert",
+      "C": "ein Denkmal auf einem Friedhof",
+      "D": "ein Kunstwerk in einer Galerie"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 269,
+    "question": "Was ist der Volkstrauertag?",
+    "options": {
+      "A": "der Jahrestag des Kriegsendes",
+      "B": "ein Gedenktag für die Opfer von Kriegen und Gewaltherrschaft",
+      "C": "ein Feiertag für Kriegsveteranen",
+      "D": "der Jahrestag der deutschen Teilung"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 270,
+    "question": "Was ist der Buß- und Bettag?",
+    "options": {
+      "A": "ein staatlicher Feiertag",
+      "B": "ein evangelischer Feiertag, der in einigen Bundesländern arbeitsfrei ist",
+      "C": "ein katholischer Feiertag",
+      "D": "ein muslimischer Feiertag"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 271,
+    "question": "Was ist die Reformation?",
+    "options": {
+      "A": "die Gründung der katholischen Kirche",
+      "B": "die kirchliche Reformbewegung von Martin Luther, die zur Entstehung des Protestantismus führte",
+      "C": "die Trennung von Staat und Kirche",
+      "D": "eine politische Revolution"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 272,
+    "question": "Wer war Martin Luther?",
+    "options": {
+      "A": "ein deutscher Kaiser",
+      "B": "ein Reformator, der die protestantische Kirchenbewegung begründete",
+      "C": "ein Philosoph",
+      "D": "ein Maler der Renaissance"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 273,
+    "question": "Wann begann die Reformation?",
+    "options": {
+      "A": "1417",
+      "B": "1517",
+      "C": "1617",
+      "D": "1717"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 274,
+    "question": "Was sind die zwei großen Konfessionen im deutschen Christentum?",
+    "options": {
+      "A": "evangelisch und orthodox",
+      "B": "evangelisch und katholisch",
+      "C": "protestantisch und anglikanisch",
+      "D": "lutherisch und calvinistisch"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 275,
+    "question": "Welche ist die größte Einwanderergruppe in Deutschland?",
+    "options": {
+      "A": "Menschen aus Polen",
+      "B": "Menschen türkischer Herkunft",
+      "C": "Menschen aus dem früheren Jugoslawien",
+      "D": "Menschen aus Russland"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 276,
+    "question": "Was ist der Islam?",
+    "options": {
+      "A": "eine asiatische Religion",
+      "B": "eine der großen Weltreligionen, deren Anhänger Muslime sind und an Allah glauben",
+      "C": "eine arabische Nationalreligion",
+      "D": "eine Form des Buddhismus"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 277,
+    "question": "Wann feiert die muslimische Gemeinschaft das Opferfest (Eid al-Adha)?",
+    "options": {
+      "A": "nach dem Fastenmonat Ramadan",
+      "B": "am Ende der Pilgerreise nach Mekka (Haddsch)",
+      "C": "zu Beginn des islamischen Neujahrs",
+      "D": "am Geburtstag des Propheten Mohammed"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 278,
+    "question": "Was ist Chanukka?",
+    "options": {
+      "A": "ein muslimisches Fest",
+      "B": "ein jüdisches Lichterfest",
+      "C": "ein christliches Fest",
+      "D": "ein hinduistisches Fest"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 279,
+    "question": "Was ist das Oktoberfest?",
+    "options": {
+      "A": "ein nationales Fest in ganz Deutschland",
+      "B": "ein weltbekanntes Volksfest in München, Bayern",
+      "C": "ein historisches Erntedankfest",
+      "D": "ein mittelalterliches Ritterfest"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 280,
+    "question": "Was ist der Karneval?",
+    "options": {
+      "A": "ein bayerisches Fest",
+      "B": "ein Fest vor der Fastenzeit, bekannt für Umzüge und Kostüme, besonders in Köln, Düsseldorf und Mainz",
+      "C": "ein hanseatisches Stadtfest",
+      "D": "ein christliches Osterfest"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 281,
+    "question": "Was ist der Berliner Pfannkuchen (Berliner)?",
+    "options": {
+      "A": "ein Pfannkuchen aus Berlin",
+      "B": "ein Gebäck, das in Deutschland häufig am Karneval gegessen wird",
+      "C": "ein typisches Berliner Abendessen",
+      "D": "ein traditionelles Weihnachtsgebäck"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 282,
+    "question": "Was ist Sauerkraut?",
+    "options": {
+      "A": "ein saures Getränk",
+      "B": "fermentierter Weißkohl, eine traditionelle deutsche Beilage",
+      "C": "eine Salatsoße",
+      "D": "ein saures Brot"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 283,
+    "question": "Was ist das Heidelberger Schloss?",
+    "options": {
+      "A": "der Sitz der Landesregierung von Baden-Württemberg",
+      "B": "eine berühmte Schlossruine in Heidelberg, Baden-Württemberg",
+      "C": "ein Schloss in der Nähe von München",
+      "D": "ein Schloss in Berlin"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 284,
+    "question": "Was ist Schloss Neuschwanstein?",
+    "options": {
+      "A": "ein Schloss in Berlin",
+      "B": "ein Märchenschloss in Bayern, das König Ludwig II. bauen ließ",
+      "C": "der Sitz der bayerischen Landesregierung",
+      "D": "eine mittelalterliche Burg am Rhein"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 285,
+    "question": "Was ist die Loreley?",
+    "options": {
+      "A": "eine Stadt am Rhein",
+      "B": "ein Felsen am Rhein, mit dem eine Sage verbunden ist",
+      "C": "ein Fluss in Deutschland",
+      "D": "ein Berg in der Eifel"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 286,
+    "question": "Was ist der Schwarzwald?",
+    "options": {
+      "A": "ein Wald in Brandenburg",
+      "B": "ein Mittelgebirge im Südwesten Baden-Württembergs",
+      "C": "ein Nationalpark in Bayern",
+      "D": "eine Gebirgsregion in Sachsen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 287,
+    "question": "Was ist der Bodensee?",
+    "options": {
+      "A": "ein See in Brandenburg",
+      "B": "ein großer See im Süden Deutschlands, der an die Schweiz und Österreich grenzt",
+      "C": "ein See in Bayern",
+      "D": "ein See in Sachsen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 288,
+    "question": "Was ist die Zugspitze?",
+    "options": {
+      "A": "ein Berg in Sachsen",
+      "B": "der höchste Berg Deutschlands in Bayern",
+      "C": "ein Berg im Schwarzwald",
+      "D": "ein Berg im Harz"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 289,
+    "question": "Welcher Fluss fließt durch die meisten deutschen Bundesländer?",
+    "options": {
+      "A": "die Mosel",
+      "B": "der Rhein",
+      "C": "die Elbe",
+      "D": "die Donau"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 290,
+    "question": "Was ist der größte See Deutschlands?",
+    "options": {
+      "A": "der Chiemsee",
+      "B": "der Bodensee (als größter Anteil Deutschlands)",
+      "C": "der Müritz",
+      "D": "der Starnberger See"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": 291,
+    "question": "Welche deutschen Städte sind Stadtstaaten?",
+    "options": {
+      "A": "Berlin, München, Hamburg",
+      "B": "Berlin, Hamburg, Bremen",
+      "C": "Hamburg, Frankfurt, Köln",
+      "D": "Berlin, Köln, Bremen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 292,
+    "question": "Was ist die Europäische Union (EU)?",
+    "options": {
+      "A": "eine Militärallianz",
+      "B": "ein wirtschaftlicher und politischer Zusammenschluss von europäischen Staaten",
+      "C": "eine Freihandelszone",
+      "D": "eine Kulturgemeinschaft"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 293,
+    "question": "Was ist der Euro?",
+    "options": {
+      "A": "die Währung aller europäischen Länder",
+      "B": "die gemeinsame Währung der meisten EU-Mitgliedstaaten",
+      "C": "die Währung der NATO",
+      "D": "eine digitale Währung"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 294,
+    "question": "Was ist der Schengen-Raum?",
+    "options": {
+      "A": "eine Militärzone in Europa",
+      "B": "ein Gebiet in Europa mit freiem Personenverkehr ohne Grenzkontrollen",
+      "C": "ein Wirtschaftsgebiet der EU",
+      "D": "ein Handelsabkommen"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 295,
+    "question": "Was ist das Europäische Parlament?",
+    "options": {
+      "A": "das Parlament der NATO",
+      "B": "das Parlament der Europäischen Union, direkt von den EU-Bürgern gewählt",
+      "C": "eine Versammlung europäischer Regierungen",
+      "D": "das Parlament des Europarats"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 296,
+    "question": "Was ist der Europäische Rat?",
+    "options": {
+      "A": "das Parlament der EU",
+      "B": "das Gremium der Staats- und Regierungschefs der EU-Mitgliedstaaten",
+      "C": "das Gericht der EU",
+      "D": "die Regierung der EU"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 297,
+    "question": "Was ist die Europäische Kommission?",
+    "options": {
+      "A": "das Parlament der EU",
+      "B": "die Regierung der EU, die Gesetze vorschlägt und umsetzt",
+      "C": "der Gerichtshof der EU",
+      "D": "die Außenvertretung der EU"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 298,
+    "question": "Was ist der Europäische Gerichtshof (EuGH)?",
+    "options": {
+      "A": "das Menschenrechtsgericht Europas",
+      "B": "das höchste Gericht der Europäischen Union",
+      "C": "ein Gericht des Europarats",
+      "D": "ein internationales Strafgericht"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 299,
+    "question": "Was ist der Europarat?",
+    "options": {
+      "A": "ein Organ der EU",
+      "B": "eine internationale Organisation zur Förderung von Demokratie, Menschenrechten und Rechtsstaatlichkeit in Europa",
+      "C": "das Parlament der EU",
+      "D": "eine Militärorganisation"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": 300,
+    "question": "Was ist das Ziel der deutschen Außenpolitik?",
+    "options": {
+      "A": "militärische Expansion",
+      "B": "Frieden, Sicherheit, Menschenrechte und internationale Zusammenarbeit",
+      "C": "wirtschaftliche Dominanz",
+      "D": "Isolation von anderen Ländern"
+    },
+    "correct_answer": "B"
+  },{
+    "id": "B1",
+    "question": "Welches Bundesland ist Berlin?",
+    "options": {
+      "A": "ein Teil von Brandenburg",
+      "B": "ein eigenständiges Bundesland und Stadtstaat",
+      "C": "die Hauptstadt von Brandenburg",
+      "D": "ein Bezirk ohne Bundeslandstatus"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "B2",
+    "question": "Wie viele Bezirke hat Berlin?",
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "14",
+      "D": "16"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "B3",
+    "question": "Wie heißt das Stadtparlament in Berlin?",
+    "options": {
+      "A": "Landtag Berlin",
+      "B": "Berliner Senat",
+      "C": "Abgeordnetenhaus von Berlin",
+      "D": "Berliner Stadtrat"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "B4",
+    "question": "Wie heißt der Regierungschef des Landes Berlin?",
+    "options": {
+      "A": "Ministerpräsident",
+      "B": "Regierender Bürgermeister",
+      "C": "Erster Bürgermeister",
+      "D": "Oberbürgermeister"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "B5",
+    "question": "Was ist das bekannteste Wahrzeichen Berlins?",
+    "options": {
+      "A": "der Berliner Dom",
+      "B": "das Berliner Schloss",
+      "C": "das Brandenburger Tor",
+      "D": "der Fernsehturm"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "B6",
+    "question": "Wo steht der Berliner Fernsehturm?",
+    "options": {
+      "A": "am Kurfürstendamm",
+      "B": "am Alexanderplatz",
+      "C": "am Potsdamer Platz",
+      "D": "am Breitscheidplatz"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "B7",
+    "question": "Welche Berliner Gedenkstätte erinnert an das Teilungsregime der DDR?",
+    "options": {
+      "A": "das Jüdische Museum",
+      "B": "die Gedenkstätte Berliner Mauer an der Bernauer Straße",
+      "C": "das Deutsche Historische Museum",
+      "D": "das Stasi-Museum"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "B8",
+    "question": "Was ist der Kurfürstendamm in Berlin?",
+    "options": {
+      "A": "ein Park in West-Berlin",
+      "B": "eine berühmte Einkaufs- und Prachtstraße im Westen Berlins",
+      "C": "ein Fluss in Berlin",
+      "D": "ein Regierungsgebäude in Berlin"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "B9",
+    "question": "In welchem Berliner Stadtteil befindet sich das Regierungsviertel?",
+    "options": {
+      "A": "in Charlottenburg",
+      "B": "in Mitte",
+      "C": "in Prenzlauer Berg",
+      "D": "in Kreuzberg"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "B10",
+    "question": "Welches ist das größte Schloss Berlins?",
+    "options": {
+      "A": "Schloss Charlottenburg",
+      "B": "Schloss Bellevue",
+      "C": "Stadtschloss (Humboldt Forum)",
+      "D": "Schloss Köpenick"
+    },
+    "correct_answer": "A"
+  }
+]
