@@ -49,14 +49,7 @@ const useStore = create(
             : [...s.forReview, id],
         })),
 
-      // Translations cache
-      translations: {}, // { [questionId]: { question_en, answers_en } }
-      setTranslation: (id, data) =>
-        set((s) => ({
-          translations: { ...s.translations, [id]: data },
-        })),
-
-      // Show translation toggle per question
+      // Show translation toggle per question (translations are built into question data)
       showTranslation: {},
       toggleShowTranslation: (id) =>
         set((s) => ({
@@ -179,11 +172,15 @@ const useStore = create(
     }),
     {
       name: 'lid-storage',
-      version: 2,
+      version: 3,
       migrate: (persisted, version) => {
         if (version < 2) {
-          // Clear old fake translations from v1
           const { translations, showTranslation, ...rest } = persisted
+          return rest
+        }
+        if (version < 3) {
+          // v3: translations are now built into question data; clear old cache
+          const { translations, ...rest } = persisted
           return rest
         }
         return persisted

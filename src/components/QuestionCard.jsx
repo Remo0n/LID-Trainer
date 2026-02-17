@@ -1,7 +1,6 @@
-import { useState, useCallback } from 'react'
+import { useCallback } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import useStore from '../store/useStore'
-import { translateQuestion } from '../utils/translate'
 
 const letters = ['A', 'B', 'C', 'D']
 
@@ -15,15 +14,11 @@ export default function QuestionCard({ question, mode = 'practice', onAnswer }) 
     toggleFavorite,
     toggleWrong,
     toggleForReview,
-    translations,
-    setTranslation,
     showTranslation,
     toggleShowTranslation,
     examAnswers,
     examAnswerQuestion,
   } = useStore()
-
-  const [translating, setTranslating] = useState(false)
 
   const qId = question.id
   const selectedAnswer =
@@ -33,7 +28,6 @@ export default function QuestionCard({ question, mode = 'practice', onAnswer }) 
   const isWrong = wrong.includes(qId)
   const isReview = forReview.includes(qId)
   const showTrans = showTranslation[qId]
-  const trans = translations[qId]
 
   const handleAnswer = useCallback(
     (idx) => {
@@ -41,27 +35,19 @@ export default function QuestionCard({ question, mode = 'practice', onAnswer }) 
         examAnswerQuestion(qId, idx)
       } else {
         answerQuestion(qId, idx)
+        // Auto-mark wrong if incorrect, auto-remove from wrong if correct
+        const isCorrect = idx === question.correctIndex
+        const alreadyMarkedWrong = wrong.includes(qId)
+        if (!isCorrect && !alreadyMarkedWrong) {
+          toggleWrong(qId)
+        } else if (isCorrect && alreadyMarkedWrong) {
+          toggleWrong(qId)
+        }
       }
       if (onAnswer) onAnswer(idx)
     },
-    [qId, mode, examAnswerQuestion, answerQuestion, onAnswer]
+    [qId, mode, examAnswerQuestion, answerQuestion, onAnswer, question.correctIndex, wrong, toggleWrong]
   )
-
-  const handleTranslate = async () => {
-    if (trans) {
-      toggleShowTranslation(qId)
-      return
-    }
-    setTranslating(true)
-    try {
-      const result = await translateQuestion(question)
-      setTranslation(qId, result)
-      toggleShowTranslation(qId)
-    } catch (e) {
-      console.error('Translation failed:', e)
-    }
-    setTranslating(false)
-  }
 
   const getAnswerClass = (idx) => {
     const classes = ['answer-option']
@@ -69,7 +55,6 @@ export default function QuestionCard({ question, mode = 'practice', onAnswer }) 
       if (selectedAnswer === idx) classes.push('selected')
       return classes.join(' ')
     }
-    // Practice mode: show correct/wrong after answering
     if (!hasAnswered) return classes.join(' ')
     classes.push('disabled')
     if (idx === question.correctIndex) classes.push('correct')
@@ -80,7 +65,7 @@ export default function QuestionCard({ question, mode = 'practice', onAnswer }) 
   return (
     <div className="card card-lg question-card">
       <div className="question-header">
-        <span className="question-number">Question {qId} / {question.total || 300}</span>
+        <span className="question-number">Question {qId} / {question.total || 310}</span>
         {mode === 'practice' && (
           <div className="question-marks">
             <button
@@ -113,14 +98,14 @@ export default function QuestionCard({ question, mode = 'practice', onAnswer }) 
 
       <div className="question-text">{question.question_de}</div>
       <AnimatePresence>
-        {showTrans && trans && (
+        {showTrans && question.question_en && (
           <motion.div
             className="question-text-en"
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
           >
-            {trans.question_en}
+            {question.question_en}
           </motion.div>
         )}
       </AnimatePresence>
@@ -128,10 +113,9 @@ export default function QuestionCard({ question, mode = 'practice', onAnswer }) 
       {mode === 'practice' && (
         <button
           className={`translate-btn${showTrans ? ' active' : ''}`}
-          onClick={handleTranslate}
-          disabled={translating}
+          onClick={() => toggleShowTranslation(qId)}
         >
-          🌐 {translating ? 'Translating...' : showTrans ? 'Hide Translation' : 'Translate'}
+          🌐 {showTrans ? 'Hide Translation' : 'Translate'}
         </button>
       )}
 
@@ -149,14 +133,14 @@ export default function QuestionCard({ question, mode = 'practice', onAnswer }) 
             <div className="answer-text-group">
               <div>{answer}</div>
               <AnimatePresence>
-                {showTrans && trans && trans.answers_en[idx] && (
+                {showTrans && question.answers_en && question.answers_en[idx] && (
                   <motion.div
                     className="answer-text-en"
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
                   >
-                    {trans.answers_en[idx]}
+                    {question.answers_en[idx]}
                   </motion.div>
                 )}
               </AnimatePresence>
